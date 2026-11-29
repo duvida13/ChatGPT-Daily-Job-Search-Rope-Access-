@@ -1,7 +1,7 @@
 # Seen jobs
 
-Version: **2026-11-27 v1**  
-Stable IDs: **326 distinct records (RA-001–RA-326)**
+Version: **2026-11-30 v1**  
+Stable IDs: **327 distinct records (RA-001–RA-327)**
 
 Background deduplication list used by the scheduled search. This is not a daily publication.
 
@@ -356,6 +356,8 @@ Background deduplication list used by the scheduled search. This is not a daily 
 
 | RA-326 | ALBIN Usługi Remontowe | Alpinista przemysłowy – prace na linach (K/M) | Poland | Warsaw and Mazovia; rope-access façade repairs and painting, sealing, roof work and snow removal | [source](https://albin.com.pl/praca/alpinista-przemyslowy/) | live | 2026-11-27 |
 
+| RA-327 | Bilfinger Height Specialists | Freelancer IRATA L1, 2 or 3 | Netherlands | Projects across the Netherlands; industrial, maritime and civil rope-access work | [source](https://heightspecialists.com/vacatures/irata-l1-2-of-3-zzp/) | live | 2026-11-30 |
+
 ## Campaign and availability rules
 
 - Every existing RA ID is already seen: suppress it from future digests unless a verified new hiring episode qualifies below. Never republish merely because publication history is missing.
@@ -445,3 +447,4 @@ This compact background table records only public campaign evidence. Historical 
 | RA-324 | 1 | Indeed jk b00e342ec2f4c77e; Ediliziaerea Srl | 2026-11-25 | 2026-11-25 | unknown | 2026-11-25; open; [current employer-authored advert with explicit role-specific application instructions](https://it.indeed.com/viewjob?jk=b00e342ec2f4c77e) | 2026-11-25; [digest](digests/2026-11-25.md) | Distinct Desio rope-access technician recruitment for façade, roof and fall-protection work; no reopening claimed |
 | RA-325 | 1 | ANETVA tecnico-a-en-trabajos-verticales-3; Vertikalia employer careers form | 2026-11-26 | 2026-11-26 | unknown | 2026-11-26; open for one early-2027 vacancy; [authorized industry-association advert with explicit employer application instructions](https://www.anetva.org/oferta-de-empleo/tecnico-a-en-trabajos-verticales-3/) and active [employer CV form](https://vertikalia.es/contacto/trabaja-con-nosotros/) | 2026-11-26; [digest](digests/2026-11-26.md) | Distinct Vertikalia Asturias recruitment for one permanent rope-access technician; no reopening claimed |
 | RA-326 | 1 | albin.com.pl/praca/alpinista-przemyslowy; employer jobs index albin.com.pl/praca/ | 2026-11-27 | 2026-11-27 | unknown | 2026-11-27; open; [employer advert with embedded job-specific application form](https://albin.com.pl/praca/alpinista-przemyslowy/) and listed on the [current employer jobs index](https://albin.com.pl/praca/) | 2026-11-27; [digest](digests/2026-11-27.md) | Distinct ALBIN Warsaw/Mazovia rope-access construction recruitment; no reopening claimed |
+| RA-327 | 1 | heightspecialists.com/vacatures/irata-l1-2-of-3-zzp/ | 2026-11-30 | 2026-11-30 | unknown | 2026-11-30; open; [employer advert with explicit role-specific application instructions](https://heightspecialists.com/vacatures/irata-l1-2-of-3-zzp/) | 2026-11-30; [digest](digests/2026-11-30.md) | Distinct freelance/ZZP recruitment campaign for IRATA Levels 1–3 across Netherlands projects; separate from permanent-employee campaigns; no reopening claimed |
