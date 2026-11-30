@@ -1,7 +1,7 @@
 # Seen jobs
 
-Version: **2026-11-30 v1**  
-Stable IDs: **327 distinct records (RA-001–RA-327)**
+Version: **2026-12-01 v1**  
+Stable IDs: **328 distinct records (RA-001–RA-328)**
 
 Background deduplication list used by the scheduled search. This is not a daily publication.
 
@@ -358,6 +358,8 @@ Background deduplication list used by the scheduled search. This is not a daily 
 
 | RA-327 | Bilfinger Height Specialists | Freelancer IRATA L1, 2 or 3 | Netherlands | Projects across the Netherlands; industrial, maritime and civil rope-access work | [source](https://heightspecialists.com/vacatures/irata-l1-2-of-3-zzp/) | live | 2026-11-30 |
 
+| RA-328 | Stadler + Schaaf Mess- und Regeltechnik GmbH | Industriekletterer Elektrotechnik (m/w/d) | Germany | Ludwigshafen am Rhein; fixed chemical-industry client site; EMSR/electrical installation, cable work, maintenance and inspection using rope access | [source](https://jobs.stadler-schaaf.de/Industriekletterer-Elektrotechnik-mwd-de-j381.html) | live | 2026-12-01 |
+
 ## Campaign and availability rules
 
 - Every existing RA ID is already seen: suppress it from future digests unless a verified new hiring episode qualifies below. Never republish merely because publication history is missing.
@@ -448,3 +450,5 @@ This compact background table records only public campaign evidence. Historical 
 | RA-325 | 1 | ANETVA tecnico-a-en-trabajos-verticales-3; Vertikalia employer careers form | 2026-11-26 | 2026-11-26 | unknown | 2026-11-26; open for one early-2027 vacancy; [authorized industry-association advert with explicit employer application instructions](https://www.anetva.org/oferta-de-empleo/tecnico-a-en-trabajos-verticales-3/) and active [employer CV form](https://vertikalia.es/contacto/trabaja-con-nosotros/) | 2026-11-26; [digest](digests/2026-11-26.md) | Distinct Vertikalia Asturias recruitment for one permanent rope-access technician; no reopening claimed |
 | RA-326 | 1 | albin.com.pl/praca/alpinista-przemyslowy; employer jobs index albin.com.pl/praca/ | 2026-11-27 | 2026-11-27 | unknown | 2026-11-27; open; [employer advert with embedded job-specific application form](https://albin.com.pl/praca/alpinista-przemyslowy/) and listed on the [current employer jobs index](https://albin.com.pl/praca/) | 2026-11-27; [digest](digests/2026-11-27.md) | Distinct ALBIN Warsaw/Mazovia rope-access construction recruitment; no reopening claimed |
 | RA-327 | 1 | heightspecialists.com/vacatures/irata-l1-2-of-3-zzp/ | 2026-11-30 | 2026-11-30 | unknown | 2026-11-30; open; [employer advert with explicit role-specific application instructions](https://heightspecialists.com/vacatures/irata-l1-2-of-3-zzp/) | 2026-11-30; [digest](digests/2026-11-30.md) | Distinct freelance/ZZP recruitment campaign for IRATA Levels 1–3 across Netherlands projects; separate from permanent-employee campaigns; no reopening claimed |
+
+| RA-328 | 1 | employer job j381; application form f381 | 2026-12-01 | 2026-12-01 | unknown | 2026-12-01; open; [employer advert](https://jobs.stadler-schaaf.de/Industriekletterer-Elektrotechnik-mwd-de-j381.html) with working [job-specific application form](https://jobs.stadler-schaaf.de/Industriekletterer-Elektrotechnik-mwd-de-f381.html) | 2026-12-01; [digest](digests/2026-12-01.md) | Distinct permanent Ludwigshafen electrical industrial-rope-access campaign at a fixed chemical-industry client site; no reopening claimed |
