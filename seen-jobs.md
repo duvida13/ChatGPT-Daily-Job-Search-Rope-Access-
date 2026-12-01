@@ -1,7 +1,7 @@
 # Seen jobs
 
-Version: **2026-12-01 v1**  
-Stable IDs: **328 distinct records (RA-001–RA-328)**
+Version: **2026-12-02 v1**  
+Stable IDs: **329 distinct records (RA-001–RA-329)**
 
 Background deduplication list used by the scheduled search. This is not a daily publication.
 
@@ -360,6 +360,8 @@ Background deduplication list used by the scheduled search. This is not a daily 
 
 | RA-328 | Stadler + Schaaf Mess- und Regeltechnik GmbH | Industriekletterer Elektrotechnik (m/w/d) | Germany | Ludwigshafen am Rhein; fixed chemical-industry client site; EMSR/electrical installation, cable work, maintenance and inspection using rope access | [source](https://jobs.stadler-schaaf.de/Industriekletterer-Elektrotechnik-mwd-de-j381.html) | live | 2026-12-01 |
 
+| RA-329 | Lavoropiù S.p.A. / undisclosed client | Operatore/trice su fune | Italy | Rome, Tiburtina area; building-envelope maintenance, fall-protection installation, waterproofing, roof and glazed-façade maintenance, and high-level window cleaning | [source](https://www.lavoropiu.it/offerta/operatore-trice-su-fune-103707) | live | 2026-12-02 |
+
 ## Campaign and availability rules
 
 - Every existing RA ID is already seen: suppress it from future digests unless a verified new hiring episode qualifies below. Never republish merely because publication history is missing.
@@ -452,3 +454,5 @@ This compact background table records only public campaign evidence. Historical 
 | RA-327 | 1 | heightspecialists.com/vacatures/irata-l1-2-of-3-zzp/ | 2026-11-30 | 2026-11-30 | unknown | 2026-11-30; open; [employer advert with explicit role-specific application instructions](https://heightspecialists.com/vacatures/irata-l1-2-of-3-zzp/) | 2026-11-30; [digest](digests/2026-11-30.md) | Distinct freelance/ZZP recruitment campaign for IRATA Levels 1–3 across Netherlands projects; separate from permanent-employee campaigns; no reopening claimed |
 
 | RA-328 | 1 | employer job j381; application form f381 | 2026-12-01 | 2026-12-01 | unknown | 2026-12-01; open; [employer advert](https://jobs.stadler-schaaf.de/Industriekletterer-Elektrotechnik-mwd-de-j381.html) with working [job-specific application form](https://jobs.stadler-schaaf.de/Industriekletterer-Elektrotechnik-mwd-de-f381.html) | 2026-12-01; [digest](digests/2026-12-01.md) | Distinct permanent Ludwigshafen electrical industrial-rope-access campaign at a fixed chemical-industry client site; no reopening claimed |
+
+| RA-329 | 1 | Lavoropiù job 103707; Trovolavoro 1511346; earlier mirror 1441573; Oliver WEB job-specific application token | 2026-12-02 | 2026-12-02 | unknown | 2026-12-02; open; [authorized recruiter advert](https://www.lavoropiu.it/offerta/operatore-trice-su-fune-103707) with working [job-specific application form](https://oliverweb.lavoropiu.it/Consenso.aspx?cdFonte=041&cdannu=B+RkrnvOi5pAHb0zHYjmww%3D%3D) | 2026-12-02; [digest](digests/2026-12-02.md) | Distinct Rome Tiburtina building-envelope rope-access campaign; mirrors are one continuous episode; no reopening claimed |
