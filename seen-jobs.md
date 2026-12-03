@@ -1,7 +1,7 @@
 # Seen jobs
 
-Version: **2026-12-03 v1**  
-Stable IDs: **330 distinct records (RA-001–RA-330)**
+Version: **2026-12-04 v1**  
+Stable IDs: **331 distinct records (RA-001–RA-331)**
 
 Background deduplication list used by the scheduled search. This is not a daily publication.
 
@@ -364,6 +364,8 @@ Background deduplication list used by the scheduled search. This is not a daily 
 
 | RA-330 | BCN Treballs d'alçada | Oficial de trabajos verticales | Spain | Barcelona; permanent full-time rope-access rehabilitation and maintenance work, with masonry and painting experience requested | [source](https://ttrinternational.com/ofertas-de-empleo/oficial-de-trabajos-verticales-en-barcelona/) | live | 2026-12-03 |
 
+| RA-331 | ARHIS / GENERALISTE | Cordiste Industrie Urbain (H/F) | Luxembourg | Munsbach; full-time fixed-term work across energy, petrochemical, chemical, cement, steel, building and civil-engineering environments | [source](https://www.arhis.lu/fr/offre-emploi/10503) | live | 2026-12-04 |
+
 ## Campaign and availability rules
 
 - Every existing RA ID is already seen: suppress it from future digests unless a verified new hiring episode qualifies below. Never republish merely because publication history is missing.
@@ -460,3 +462,5 @@ This compact background table records only public campaign evidence. Historical 
 | RA-329 | 1 | Lavoropiù job 103707; Trovolavoro 1511346; earlier mirror 1441573; Oliver WEB job-specific application token | 2026-12-02 | 2026-12-02 | unknown | 2026-12-02; open; [authorized recruiter advert](https://www.lavoropiu.it/offerta/operatore-trice-su-fune-103707) with working [job-specific application form](https://oliverweb.lavoropiu.it/Consenso.aspx?cdFonte=041&cdannu=B+RkrnvOi5pAHb0zHYjmww%3D%3D) | 2026-12-02; [digest](digests/2026-12-02.md) | Distinct Rome Tiburtina building-envelope rope-access campaign; mirrors are one continuous episode; no reopening claimed |
 
 | RA-330 | 1 | TTR International oficial-de-trabajos-verticales-en-barcelona; BCN Treballs d'alçada | 2026-12-03 | 2026-12-03 | unknown | 2026-12-03; open; [authorized specialist job-board advert with explicit employer application instructions](https://ttrinternational.com/ofertas-de-empleo/oficial-de-trabajos-verticales-en-barcelona/) and listed among [current vacancies](https://ttrinternational.com/es/ofertas-de-empleo/) | 2026-12-03; [digest](digests/2026-12-03.md) | Distinct permanent Barcelona rope-access rehabilitation and maintenance recruitment; no reopening claimed |
+
+| RA-331 | 1 | ARHIS offer 10503; my.arhis.lu job-specific apply/10503 | 2026-12-04 | 2026-12-04 | unknown | 2026-12-04; open; [authorized recruiter advert](https://www.arhis.lu/fr/offre-emploi/10503) with working [job-specific application form](https://my.arhis.lu/jobboard/candidates/apply/10503) | 2026-12-04; [digest](digests/2026-12-04.md) | Distinct Munsbach industrial/urban rope-access fixed-term campaign published 2026-12-01; no reopening claimed |
