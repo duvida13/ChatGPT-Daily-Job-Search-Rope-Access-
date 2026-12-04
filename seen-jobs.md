@@ -1,7 +1,7 @@
 # Seen jobs
 
-Version: **2026-12-04 v1**  
-Stable IDs: **331 distinct records (RA-001–RA-331)**
+Version: **2026-12-05 v1**  
+Stable IDs: **332 distinct records (RA-001–RA-332)**
 
 Background deduplication list used by the scheduled search. This is not a daily publication.
 
@@ -366,6 +366,8 @@ Background deduplication list used by the scheduled search. This is not a daily 
 
 | RA-331 | ARHIS / GENERALISTE | Cordiste Industrie Urbain (H/F) | Luxembourg | Munsbach; full-time fixed-term work across energy, petrochemical, chemical, cement, steel, building and civil-engineering environments | [source](https://www.arhis.lu/fr/offre-emploi/10503) | live | 2026-12-04 |
 
+| RA-332 | summiTec GmbH & Co. KG | Industriekletterer (m/w/d) | Germany | Dortmund base; full-time industrial rope-access cleaning, maintenance, access setup and assembly support at chemical parks, industrial plants and worksites | [source](https://summitec.de/karriere) | live | 2026-12-05 |
+
 ## Campaign and availability rules
 
 - Every existing RA ID is already seen: suppress it from future digests unless a verified new hiring episode qualifies below. Never republish merely because publication history is missing.
@@ -464,3 +466,5 @@ This compact background table records only public campaign evidence. Historical 
 | RA-330 | 1 | TTR International oficial-de-trabajos-verticales-en-barcelona; BCN Treballs d'alçada | 2026-12-03 | 2026-12-03 | unknown | 2026-12-03; open; [authorized specialist job-board advert with explicit employer application instructions](https://ttrinternational.com/ofertas-de-empleo/oficial-de-trabajos-verticales-en-barcelona/) and listed among [current vacancies](https://ttrinternational.com/es/ofertas-de-empleo/) | 2026-12-03; [digest](digests/2026-12-03.md) | Distinct permanent Barcelona rope-access rehabilitation and maintenance recruitment; no reopening claimed |
 
 | RA-331 | 1 | ARHIS offer 10503; my.arhis.lu job-specific apply/10503 | 2026-12-04 | 2026-12-04 | unknown | 2026-12-04; open; [authorized recruiter advert](https://www.arhis.lu/fr/offre-emploi/10503) with working [job-specific application form](https://my.arhis.lu/jobboard/candidates/apply/10503) | 2026-12-04; [digest](digests/2026-12-04.md) | Distinct Munsbach industrial/urban rope-access fixed-term campaign published 2026-12-01; no reopening claimed |
+
+| RA-332 | 1 | summitec.de/karriere; Workwise job 130720; OproMa 14934308 | 2026-12-05 | 2026-12-05 | unknown | 2026-12-05; open; [employer careers advert with embedded role-specific application form](https://summitec.de/karriere) and working [authorized job-specific application route](https://www.workwise.io/bewerben?id=130720) | 2026-12-05; [digest](digests/2026-12-05.md) | Distinct permanent Dortmund industrial rope-access maintenance campaign; no reopening claimed |
