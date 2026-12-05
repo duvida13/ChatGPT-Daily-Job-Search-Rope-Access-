@@ -1,6 +1,6 @@
 # Seen jobs
 
-Version: **2026-12-05 v1**  
+Version: **2026-12-06 v1**  
 Stable IDs: **332 distinct records (RA-001–RA-332)**
 
 Background deduplication list used by the scheduled search. This is not a daily publication.
@@ -215,7 +215,7 @@ Background deduplication list used by the scheduled search. This is not a daily 
 | RA-203 | GSSP – Global Skill Service Portugal | Coating Inspector / Rope Access Technician | Belgium | Belgium / international projects; exact site not stated | [source](https://emprego.sapo.pt/offers/coating-inspector-rope-access-technician?id=3e0d3600-0a3c-4f96-b50f-e7940dbe5eec) | live | 2026-09-29 |
 | RA-204 | Aker Solutions via NES Advantage / NES Fircroft | NDT Inspector | Norway | Sandsli, Hordaland; land-based with offshore travel | [source](https://www.nesfircroft.com/job/ndt-inspektr---publisert/) | live | 2026-09-29 |
 | RA-205 | JKS A/S | Mechanical Fitter – Industrial Machinery | Denmark | Juelsminde | [source](https://workindenmark.jobnet.dk/find-job/ab73efb8-1141-4949-8c4a-fc123d140f37) | live | 2026-09-29 |
-| RA-206 | SafeReach AB | Experienced Rope Access Technician / Industriklättrare | Sweden | Stockholm; fixed-term 7–8 months | [source](https://se.indeed.com/q-irata-jobb.html?q=irata&vjk=9071a2792a9ac4c2) | live | 2026-10-03 |
+| RA-206 | SafeReach AB | Experienced Rope Access Technician / Industriklättrare | Sweden | Stockholm; fixed-term 7–8 months | [source](https://se.indeed.com/q-irata-jobb.html?q=irata&vjk=9071a2792a9ac4c2) | closed/employer-not-actively-hiring | 2026-12-06 |
 | RA-207 | 3KER RAS GROUP / Piepenbrock | Industriekletterer / Höhenarbeiter | Germany | Hamburg and nationwide projects | [source](https://www.arbeitsagentur.de/jobsuche/jobdetail/13103-3134107_4061579-S) | live | 2026-09-29 |
 | RA-208 | ARCTEC services | Konstruktionsmechaniker / Industriekletterer | Germany | Pulheim; industrial plants and occasional deployment | [source](https://www.arbeitsagentur.de/jobsuche/jobdetail/15160-SNXRTQFCO121QT7R-S) | live | 2026-09-29 |
 | RA-209 | Industrie Kletterer Hamburg IKH GmbH | Industriekletterer Level 1–3 | Germany | Hamburg and surrounding region | [source](https://www.industrie-kletterer-hamburg.de/ueber-uns/jobs-bei-ikh/) | live | 2026-09-29 |
@@ -468,3 +468,5 @@ This compact background table records only public campaign evidence. Historical 
 | RA-331 | 1 | ARHIS offer 10503; my.arhis.lu job-specific apply/10503 | 2026-12-04 | 2026-12-04 | unknown | 2026-12-04; open; [authorized recruiter advert](https://www.arhis.lu/fr/offre-emploi/10503) with working [job-specific application form](https://my.arhis.lu/jobboard/candidates/apply/10503) | 2026-12-04; [digest](digests/2026-12-04.md) | Distinct Munsbach industrial/urban rope-access fixed-term campaign published 2026-12-01; no reopening claimed |
 
 | RA-332 | 1 | summitec.de/karriere; Workwise job 130720; OproMa 14934308 | 2026-12-05 | 2026-12-05 | unknown | 2026-12-05; open; [employer careers advert with embedded role-specific application form](https://summitec.de/karriere) and working [authorized job-specific application route](https://www.workwise.io/bewerben?id=130720) | 2026-12-05; [digest](digests/2026-12-05.md) | Distinct permanent Dortmund industrial rope-access maintenance campaign; no reopening claimed |
+
+| RA-206 | 1 | Indeed jk 9071a2792a9ac4c2; safereach.se/jobba-hos-oss | unknown | 2026-10-03 | 2026-12-06; employer careers page states it is not actively recruiting; [evidence](https://safereach.se/jobba-hos-oss/) | 2026-12-06; closed; [employer careers page](https://safereach.se/jobba-hos-oss/) | unknown | No reopening evidence |
