@@ -1,7 +1,7 @@
 # Seen jobs
 
-Version: **2026-12-06 v1**  
-Stable IDs: **332 distinct records (RA-001–RA-332)**
+Version: **2026-12-07 v1**  
+Stable IDs: **333 distinct records (RA-001–RA-333)**
 
 Background deduplication list used by the scheduled search. This is not a daily publication.
 
@@ -27,7 +27,7 @@ Background deduplication list used by the scheduled search. This is not a daily 
 | RA-018 | RTS Wind UK | Rope Access Blade Technicians | UK | UK onshore | [source](https://uk.linkedin.com/company/rts-wind-ltd) | needs-revalidation | 2026-08-12 |
 | RA-019 | Swire Renewable Energy | Blade Technician season 2026 | UK | London / remote deployment | [source](https://uk.indeed.com/viewjob?jk=e2657b103f9650dc) | needs-revalidation | 2026-08-12 |
 | RA-020 | Smith Services | Rope Access Technician Window Cleaning | UK | West Midlands | [source](https://irata.org/jobs) | needs-revalidation | 2026-08-12 |
-| RA-021 | Bidvest Noonan | Rope Access Technician – Industrial Cleaning | Ireland | Swords, County Dublin | [source](https://ie.indeed.com/viewjob?jk=d7bcfa479b2d6fd9) | unclear/application-route-redirect | 2026-10-12 |
+| RA-021 | Bidvest Noonan | Rope Access Technician – Industrial Cleaning | Ireland | Swords, County Dublin | [source](https://ie.indeed.com/viewjob?jk=d7bcfa479b2d6fd9) | closed/expired-application-route | 2026-12-07 |
 | RA-022 | Sky-Access | Rope Access Technician | Netherlands | Roosendaal; national/international projects | [source](https://sky-access.com/vacatures/) | live | 2026-09-29 |
 | RA-023 | Sky-Access | Rope Access Technician / Supervisor | Netherlands | Roosendaal | [source](https://sky-access.com/vacatures/) | live | 2026-09-29 |
 | RA-024 | Fender BV | Rope Access Technician | Netherlands | Netherlands, onshore/offshore | [source](https://fenderbv.nl/vacatures/rope-access-technician/) | live | 2026-10-04 |
@@ -368,6 +368,9 @@ Background deduplication list used by the scheduled search. This is not a daily 
 
 | RA-332 | summiTec GmbH & Co. KG | Industriekletterer (m/w/d) | Germany | Dortmund base; full-time industrial rope-access cleaning, maintenance, access setup and assembly support at chemical parks, industrial plants and worksites | [source](https://summitec.de/karriere) | live | 2026-12-05 |
 
+
+| RA-333 | Cleaning Support | Touwtechnieker/alpinist | Belgium | Aartselaar base; full-time rope-access and high-level window-cleaning work at difficult-access, petrochemical and port sites in the Antwerp region | [source](https://cleaningsupport.be/job-posting/jobs-5/) | live | 2026-12-07 |
+
 ## Campaign and availability rules
 
 - Every existing RA ID is already seen: suppress it from future digests unless a verified new hiring episode qualifies below. Never republish merely because publication history is missing.
@@ -388,7 +391,7 @@ This compact background table records only public campaign evidence. Historical 
 | Campaign ID | Episode | Observed advert IDs / aliases | First observed | Last confirmed open | Confirmed closed on / reason / evidence | Last checked / availability / evidence | Published on / digest | Reopening or distinct-campaign evidence |
 |---|---|---|---|---|---|---|---|---|
 | RA-274 | 1 | rotterdam-pipefitters; apply/rotterdam?vacancy=pipefitter | 2026-10-12 | 2026-10-12 | unknown | 2026-10-12; open; [advert](https://energyrigging.com/jobs/rotterdam-pipefitters) and [application](https://energyrigging.com/apply/rotterdam?vacancy=pipefitter) | 2026-10-12; [digest](digests/2026-10-12.md) | Distinct pipefitting role, not RA-239 riggers; no reopening claimed |
-| RA-021 | unknown | ATS 24279; Indeed d7bcfa479b2d6fd9 | unknown | 2026-10-05 | unknown | 2026-10-12; unverified application; [advert](https://careers.bidvestnoonan.com/vacancies/24279/rope-access-technician--industrial-cleaning.html) Apply redirected to general vacancy search; closure not confirmed | unknown; previously seen | No reopening evidence; suppressed |
+| RA-021 | 1 | ATS 24279; Indeed d7bcfa479b2d6fd9 | unknown | 2026-10-05 | 2026-12-07; Indeed states the job has expired and the employer ATS route no longer resolves to the job-specific advert; [evidence](https://ie.indeed.com/viewjob?jk=d7bcfa479b2d6fd9) | 2026-12-07; closed; expired advert and dead job-specific application route | unknown; previously seen | No reopening evidence |
 | RA-275 | 1 | Indeed jk=cd61f1a6cc64dbad; Indeed ApplyableJobId 76b0cda8-bf44-4c2a-a575-3cadd79e2323 | 2026-10-14 | 2026-10-14 | unknown | 2026-10-14; open; [advert](https://it.indeed.com/viewjob?jk=cd61f1a6cc64dbad) and working job-specific Indeed application route | 2026-10-14; [digest](digests/2026-10-14.md) | Distinct employer and Rome building-renovation campaign; no reopening claimed |
 | RA-276 | 1 | especialista-trabajos-verticales-obra-civil-irata-3 | 2026-09-14 | 2026-10-15 | unknown | 2026-10-15; open; [advert](https://www.anetva.org/oferta-de-empleo/especialista-trabajos-verticales-obra-civil-irata-3/) with current role-specific application instructions | 2026-10-15; [digest](digests/2026-10-15.md) | Distinct Dominion chimney/civil-construction project in Portugal; no reopening claimed |
 | RA-277 | 1 | peon-especialista-en-trabajos-verticales-2 | 2026-10-08 | 2026-10-15 | unknown | 2026-10-15; open; [advert](https://www.anetva.org/oferta-de-empleo/peon-especialista-en-trabajos-verticales-2/) with current role-specific application instructions | 2026-10-15; [digest](digests/2026-10-15.md) | Distinct specialist-labourer campaign from RA-004 first-officer role; no reopening claimed |
@@ -470,3 +473,5 @@ This compact background table records only public campaign evidence. Historical 
 | RA-332 | 1 | summitec.de/karriere; Workwise job 130720; OproMa 14934308 | 2026-12-05 | 2026-12-05 | unknown | 2026-12-05; open; [employer careers advert with embedded role-specific application form](https://summitec.de/karriere) and working [authorized job-specific application route](https://www.workwise.io/bewerben?id=130720) | 2026-12-05; [digest](digests/2026-12-05.md) | Distinct permanent Dortmund industrial rope-access maintenance campaign; no reopening claimed |
 
 | RA-206 | 1 | Indeed jk 9071a2792a9ac4c2; safereach.se/jobba-hos-oss | unknown | 2026-10-03 | 2026-12-06; employer careers page states it is not actively recruiting; [evidence](https://safereach.se/jobba-hos-oss/) | 2026-12-06; closed; [employer careers page](https://safereach.se/jobba-hos-oss/) | unknown | No reopening evidence |
+
+| RA-333 | 1 | cleaningsupport.be/job-posting/jobs-5; employer embedded application form | 2026-12-07 | 2026-12-07 | unknown | 2026-12-07; open; [employer advert with embedded job-specific application form](https://cleaningsupport.be/job-posting/jobs-5/) | 2026-12-07; [digest](digests/2026-12-07.md) | Distinct full-time Antwerp-region rope-access and high-level window-cleaning campaign; no reopening claimed |
