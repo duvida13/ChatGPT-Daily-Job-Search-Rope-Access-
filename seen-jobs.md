@@ -1,7 +1,7 @@
 # Seen jobs
 
-Version: **2026-12-07 v1**  
-Stable IDs: **333 distinct records (RA-001–RA-333)**
+Version: **2026-12-08 v1**  
+Stable IDs: **335 distinct records (RA-001–RA-335)**
 
 Background deduplication list used by the scheduled search. This is not a daily publication.
 
@@ -371,6 +371,9 @@ Background deduplication list used by the scheduled search. This is not a daily 
 
 | RA-333 | Cleaning Support | Touwtechnieker/alpinist | Belgium | Aartselaar base; full-time rope-access and high-level window-cleaning work at difficult-access, petrochemical and port sites in the Antwerp region | [source](https://cleaningsupport.be/job-posting/jobs-5/) | live | 2026-12-07 |
 
+| RA-334 | IAV – Industrial Alpinists Vienna | Monteur/in bzw. Schlosser/in | Austria | Vienna and surrounding area; full-time façade rehabilitation, metalwork, ventilation construction, roof-safety-system installation and sun-protection work | [source](https://www.simplyhired.at/job/6m_tIBl1HiETf-6cVxzQRYs-JTl7AY3rk1tA4OzeLfmNTBHKUDwJQA) | live | 2026-12-08 |
+| RA-335 | HiOffice AT GmbH / client | Dachdecker/in | Austria | Linz base; Austria-wide two-person rope-supported roofing, façade, sealing, cleaning and renovation work | [source](https://jobs.ams.at/public/emps/jobs/f9915725-a607-3321-aa8a-17348ee54a0e) | live | 2026-12-08 |
+
 ## Campaign and availability rules
 
 - Every existing RA ID is already seen: suppress it from future digests unless a verified new hiring episode qualifies below. Never republish merely because publication history is missing.
@@ -475,3 +478,6 @@ This compact background table records only public campaign evidence. Historical 
 | RA-206 | 1 | Indeed jk 9071a2792a9ac4c2; safereach.se/jobba-hos-oss | unknown | 2026-10-03 | 2026-12-06; employer careers page states it is not actively recruiting; [evidence](https://safereach.se/jobba-hos-oss/) | 2026-12-06; closed; [employer careers page](https://safereach.se/jobba-hos-oss/) | unknown | No reopening evidence |
 
 | RA-333 | 1 | cleaningsupport.be/job-posting/jobs-5; employer embedded application form | 2026-12-07 | 2026-12-07 | unknown | 2026-12-07; open; [employer advert with embedded job-specific application form](https://cleaningsupport.be/job-posting/jobs-5/) | 2026-12-07; [digest](digests/2026-12-07.md) | Distinct full-time Antwerp-region rope-access and high-level window-cleaning campaign; no reopening claimed |
+
+| RA-334 | 1 | SimplyHired job 6m_tIBl1HiETf-6cVxzQRYs-JTl7AY3rk1tA4OzeLfmNTBHKUDwJQA; employer email application instruction | 2026-12-04 | 2026-12-08 | unknown | 2026-12-08; open; [current legitimate mirror with explicit role-specific application instructions](https://www.simplyhired.at/job/6m_tIBl1HiETf-6cVxzQRYs-JTl7AY3rk1tA4OzeLfmNTBHKUDwJQA) | 2026-12-08; [digest](digests/2026-12-08.md) | Distinct Vienna-area full-time metalwork and installation recruitment accepting height-worker Level 1 or training during employment; no reopening claimed |
+| RA-335 | 1 | BA reference 11949-17401582-S; AMS job f9915725-a607-3321-aa8a-17348ee54a0e; WorkMundi alias YXJiZWl0c2FnZW50dXI6MTE5NDktMTc0MDE1ODItUw | 2026-11-19 | 2026-12-08 | unknown | 2026-12-08; open; [current public-employment-service advert and job-specific AMS route](https://www.arbeitsagentur.de/jobsuche/jobdetail/11949-17401582-S), with explicit current application instructions in an [observed legitimate mirror](https://www.workmundi.com/vaga/YXJiZWl0c2FnZW50dXI6MTE5NDktMTc0MDE1ODItUw) | 2026-12-08; [digest](digests/2026-12-08.md) | Distinct Linz-based Austria-wide rope-supported roofing and renovation recruitment via HiOffice; client undisclosed; no reopening claimed |
