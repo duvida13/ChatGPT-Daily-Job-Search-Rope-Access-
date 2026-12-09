@@ -1,7 +1,7 @@
 # Seen jobs
 
-Version: **2026-12-09 v1**  
-Stable IDs: **336 distinct records (RA-001–RA-336)**
+Version: **2026-12-10 v1**  
+Stable IDs: **337 distinct records (RA-001–RA-337)**
 
 Background deduplication list used by the scheduled search. This is not a daily publication.
 
@@ -376,6 +376,8 @@ Background deduplication list used by the scheduled search. This is not a daily 
 
 | RA-336 | Delta Funi | Operaio Edile Specializzato su Fune | Italy | Sulmona legal office and Chieti operational base; full-time rope-access building work across Italy | [source](https://deltafuni.it/lavora-con-noi) | live | 2026-12-09 |
 
+| RA-337 | Provia Executive GmbH | Rope Access Technician in Special Foundation Engineering (m/f/d) 100% | Switzerland | Altdorf; temporary rope-supported rock and slope-stabilisation assignments | [source](https://www.job-room.ch/job-search/1d4050c5-cd12-441c-ac6e-525bd9a6643f) | live | 2026-12-10 |
+
 ## Campaign and availability rules
 
 - Every existing RA ID is already seen: suppress it from future digests unless a verified new hiring episode qualifies below. Never republish merely because publication history is missing.
@@ -485,3 +487,5 @@ This compact background table records only public campaign evidence. Historical 
 | RA-335 | 1 | BA reference 11949-17401582-S; AMS job f9915725-a607-3321-aa8a-17348ee54a0e; WorkMundi alias YXJiZWl0c2FnZW50dXI6MTE5NDktMTc0MDE1ODItUw | 2026-11-19 | 2026-12-08 | unknown | 2026-12-08; open; [current public-employment-service advert and job-specific AMS route](https://www.arbeitsagentur.de/jobsuche/jobdetail/11949-17401582-S), with explicit current application instructions in an [observed legitimate mirror](https://www.workmundi.com/vaga/YXJiZWl0c2FnZW50dXI6MTE5NDktMTc0MDE1ODItUw) | 2026-12-08; [digest](digests/2026-12-08.md) | Distinct Linz-based Austria-wide rope-supported roofing and renovation recruitment via HiOffice; client undisclosed; no reopening claimed |
 
 | RA-336 | 1 | deltafuni.it/lavora-con-noi; employer embedded application form and prefilled-email instructions | 2026-12-09 | 2026-12-09 | unknown | 2026-12-09; open; [employer advert with embedded role-specific application process](https://deltafuni.it/lavora-con-noi) | 2026-12-09; [digest](digests/2026-12-09.md) | Distinct full-time Italy-wide rope-access building campaign accepting IRATA Level 1 or 2; no reopening claimed |
+
+| RA-337 | 1 | Job-Room 1d4050c5-cd12-441c-ac6e-525bd9a6643f; Baujobs Schweiz d0618b32-7433-43d3-ac5c-fa948581804c | 2026-11-30 | 2026-12-10 | unknown | 2026-12-10; open; [authorized public-employment application route](https://www.job-room.ch/job-search/1d4050c5-cd12-441c-ac6e-525bd9a6643f), corroborated by [current recruiter advert](https://baujobsschweiz.ch/en/jobs/d0618b32-7433-43d3-ac5c-fa948581804c) | 2026-12-10; [digest](digests/2026-12-10.md) | Distinct Altdorf special-foundation rope-access campaign for rock and slope stabilisation; no reopening claimed |
