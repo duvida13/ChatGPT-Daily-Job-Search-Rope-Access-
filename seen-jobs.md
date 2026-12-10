@@ -1,7 +1,7 @@
 # Seen jobs
 
-Version: **2026-12-10 v1**  
-Stable IDs: **337 distinct records (RA-001–RA-337)**
+Version: **2026-12-11 v1**  
+Stable IDs: **339 distinct records (RA-001–RA-339)**
 
 Background deduplication list used by the scheduled search. This is not a daily publication.
 
@@ -378,6 +378,10 @@ Background deduplication list used by the scheduled search. This is not a daily 
 
 | RA-337 | Provia Executive GmbH | Rope Access Technician in Special Foundation Engineering (m/f/d) 100% | Switzerland | Altdorf; temporary rope-supported rock and slope-stabilisation assignments | [source](https://www.job-room.ch/job-search/1d4050c5-cd12-441c-ac6e-525bd9a6643f) | live | 2026-12-10 |
 
+| RA-338 | Bossard & Geiser GmbH | Monteur:in (80–100%) | Switzerland | Münchenstein; permanent rope-access installation, inspection, cleaning and fall-protection work | [source](https://www.jobscout24.ch/de/job/7a7fc596-e719-4db6-9371-61f8a9a79017/) | live | 2026-12-11 |
+
+| RA-339 | ELTUR-SERWIS Oddział Opole | Techniczka / Technik dostępu linowego w Sekcji Wysokościowej | Poland | Opole; four full-time industrial rope-access positions | [source](https://www.pracuj.pl/praca/techniczka-technik-dostepu-linowego-w-sekcji-wysokosciowej-opole-elektrowniana-25,oferta,1005230370) | live | 2026-12-11 |
+
 ## Campaign and availability rules
 
 - Every existing RA ID is already seen: suppress it from future digests unless a verified new hiring episode qualifies below. Never republish merely because publication history is missing.
@@ -489,3 +493,7 @@ This compact background table records only public campaign evidence. Historical 
 | RA-336 | 1 | deltafuni.it/lavora-con-noi; employer embedded application form and prefilled-email instructions | 2026-12-09 | 2026-12-09 | unknown | 2026-12-09; open; [employer advert with embedded role-specific application process](https://deltafuni.it/lavora-con-noi) | 2026-12-09; [digest](digests/2026-12-09.md) | Distinct full-time Italy-wide rope-access building campaign accepting IRATA Level 1 or 2; no reopening claimed |
 
 | RA-337 | 1 | Job-Room 1d4050c5-cd12-441c-ac6e-525bd9a6643f; Baujobs Schweiz d0618b32-7433-43d3-ac5c-fa948581804c | 2026-11-30 | 2026-12-10 | unknown | 2026-12-10; open; [authorized public-employment application route](https://www.job-room.ch/job-search/1d4050c5-cd12-441c-ac6e-525bd9a6643f), corroborated by [current recruiter advert](https://baujobsschweiz.ch/en/jobs/d0618b32-7433-43d3-ac5c-fa948581804c) | 2026-12-10; [digest](digests/2026-12-10.md) | Distinct Altdorf special-foundation rope-access campaign for rock and slope stabilisation; no reopening claimed |
+
+| RA-338 | 1 | JobScout24 7a7fc596-e719-4db6-9371-61f8a9a79017; earlier alias 1646e0f8-e9e8-49ce-8430-c2830acd0a12 | 2026-12-10 | 2026-12-11 | unknown | 2026-12-11; open; [current advert with explicit job-specific employer application instructions](https://www.jobscout24.ch/de/job/7a7fc596-e719-4db6-9371-61f8a9a79017/) | 2026-12-11; [digest](digests/2026-12-11.md) | Distinct permanent Münchenstein rope-access installer campaign; observed aliases are one continuous episode; no reopening claimed |
+
+| RA-339 | 1 | Pracuj offer 1005230370; employer profile 1074066720 | 2026-12-11 | 2026-12-11 | unknown | 2026-12-11; open; [current employer-managed advert with embedded job-specific application form](https://www.pracuj.pl/praca/techniczka-technik-dostepu-linowego-w-sekcji-wysokosciowej-opole-elektrowniana-25,oferta,1005230370) | 2026-12-11; [digest](digests/2026-12-11.md) | Distinct four-vacancy Opole industrial rope-access campaign; no reopening claimed |
