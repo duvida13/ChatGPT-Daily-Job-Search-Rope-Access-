@@ -1,7 +1,7 @@
 # Seen jobs
 
-Version: **2026-12-11 v1**  
-Stable IDs: **339 distinct records (RA-001–RA-339)**
+Version: **2026-12-12 v1**  
+Stable IDs: **340 distinct records (RA-001–RA-340)**
 
 Background deduplication list used by the scheduled search. This is not a daily publication.
 
@@ -382,6 +382,8 @@ Background deduplication list used by the scheduled search. This is not a daily 
 
 | RA-339 | ELTUR-SERWIS Oddział Opole | Techniczka / Technik dostępu linowego w Sekcji Wysokościowej | Poland | Opole; four full-time industrial rope-access positions | [source](https://www.pracuj.pl/praca/techniczka-technik-dostepu-linowego-w-sekcji-wysokosciowej-opole-elektrowniana-25,oferta,1005230370) | live | 2026-12-11 |
 
+| RA-340 | AGO Jobs & HR / undisclosed client | Touwtechnieker | Belgium | Boom; permanent full-time telecom mast installation and maintenance across Belgium | [source](https://www.ago.jobs/nl/jobs/touwtechnieker-po-paxygj7m) | live | 2026-12-12 |
+
 ## Campaign and availability rules
 
 - Every existing RA ID is already seen: suppress it from future digests unless a verified new hiring episode qualifies below. Never republish merely because publication history is missing.
@@ -497,3 +499,5 @@ This compact background table records only public campaign evidence. Historical 
 | RA-338 | 1 | JobScout24 7a7fc596-e719-4db6-9371-61f8a9a79017; earlier alias 1646e0f8-e9e8-49ce-8430-c2830acd0a12 | 2026-12-10 | 2026-12-11 | unknown | 2026-12-11; open; [current advert with explicit job-specific employer application instructions](https://www.jobscout24.ch/de/job/7a7fc596-e719-4db6-9371-61f8a9a79017/) | 2026-12-11; [digest](digests/2026-12-11.md) | Distinct permanent Münchenstein rope-access installer campaign; observed aliases are one continuous episode; no reopening claimed |
 
 | RA-339 | 1 | Pracuj offer 1005230370; employer profile 1074066720 | 2026-12-11 | 2026-12-11 | unknown | 2026-12-11; open; [current employer-managed advert with embedded job-specific application form](https://www.pracuj.pl/praca/techniczka-technik-dostepu-linowego-w-sekcji-wysokosciowej-opole-elektrowniana-25,oferta,1005230370) | 2026-12-11; [digest](digests/2026-12-11.md) | Distinct four-vacancy Opole industrial rope-access campaign; no reopening claimed |
+
+| RA-340 | 1 | AGO reference PO-PAXYGJ7M; VDAB 75184326 and 75095593; ITZU reference a0wOj000005PcLlIAK | 2026-12-12 | 2026-12-12 | unknown | 2026-12-12; open; [authorized recruiter advert with embedded job-specific application form](https://www.ago.jobs/nl/jobs/touwtechnieker-po-paxygj7m), corroborated by [current public-employment-service listing](https://www.vdab.be/vindeenjob/vacatures/75184326/touwtechnieker) | 2026-12-12; [digest](digests/2026-12-12.md) | Distinct Boom-based Belgian telecom-mast height-access campaign; observed recruiter listings are one campaign; no reopening claimed |
