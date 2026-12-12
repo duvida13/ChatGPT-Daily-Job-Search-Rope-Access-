@@ -1,7 +1,7 @@
 # Seen jobs
 
-Version: **2026-12-12 v1**  
-Stable IDs: **340 distinct records (RA-001–RA-340)**
+Version: **2026-12-13 v1**  
+Stable IDs: **341 distinct records (RA-001–RA-341)**
 
 Background deduplication list used by the scheduled search. This is not a daily publication.
 
@@ -384,6 +384,8 @@ Background deduplication list used by the scheduled search. This is not a daily 
 
 | RA-340 | AGO Jobs & HR / undisclosed client | Touwtechnieker | Belgium | Boom; permanent full-time telecom mast installation and maintenance across Belgium | [source](https://www.ago.jobs/nl/jobs/touwtechnieker-po-paxygj7m) | live | 2026-12-12 |
 
+| RA-341 | Heleblitz | Klimmer monteur bliksembeveiliging | Belgium | Damme; full-time lightning-protection installation using rope access, scaffolds and MEWPs | [source](https://www.heleblitz.be/nl/vacatures/klimmer-monteur-bliksembeveiliging) | live | 2026-12-13 |
+
 ## Campaign and availability rules
 
 - Every existing RA ID is already seen: suppress it from future digests unless a verified new hiring episode qualifies below. Never republish merely because publication history is missing.
@@ -501,3 +503,5 @@ This compact background table records only public campaign evidence. Historical 
 | RA-339 | 1 | Pracuj offer 1005230370; employer profile 1074066720 | 2026-12-11 | 2026-12-11 | unknown | 2026-12-11; open; [current employer-managed advert with embedded job-specific application form](https://www.pracuj.pl/praca/techniczka-technik-dostepu-linowego-w-sekcji-wysokosciowej-opole-elektrowniana-25,oferta,1005230370) | 2026-12-11; [digest](digests/2026-12-11.md) | Distinct four-vacancy Opole industrial rope-access campaign; no reopening claimed |
 
 | RA-340 | 1 | AGO reference PO-PAXYGJ7M; VDAB 75184326 and 75095593; ITZU reference a0wOj000005PcLlIAK | 2026-12-12 | 2026-12-12 | unknown | 2026-12-12; open; [authorized recruiter advert with embedded job-specific application form](https://www.ago.jobs/nl/jobs/touwtechnieker-po-paxygj7m), corroborated by [current public-employment-service listing](https://www.vdab.be/vindeenjob/vacatures/75184326/touwtechnieker) | 2026-12-12; [digest](digests/2026-12-12.md) | Distinct Boom-based Belgian telecom-mast height-access campaign; observed recruiter listings are one campaign; no reopening claimed |
+
+| RA-341 | 1 | employer path /nl/vacatures/klimmer-monteur-bliksembeveiliging; VDAB 75247312 and 75236475; AGO PO-Q7CSQKPK-VDAB-BE-111215; Indeed 0743769ee95ff904 | 2026-12-13 | 2026-12-13 | unknown | 2026-12-13; open; [employer advert with embedded job-specific application form](https://www.heleblitz.be/nl/vacatures/klimmer-monteur-bliksembeveiliging) | 2026-12-13; [digest](digests/2026-12-13.md) | Distinct Damme lightning-protection height-access campaign; observed mirrors are one campaign; no reopening claimed |
