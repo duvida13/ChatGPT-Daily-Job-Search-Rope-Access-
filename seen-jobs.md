@@ -1,7 +1,7 @@
 # Seen jobs
 
-Version: **2026-12-15 v1**  
-Stable IDs: **344 distinct records (RA-001–RA-344)**
+Version: **2026-12-16 v1**  
+Stable IDs: **346 distinct records (RA-001–RA-346)**
 
 Background deduplication list used by the scheduled search. This is not a daily publication.
 
@@ -400,6 +400,9 @@ Background deduplication list used by the scheduled search. This is not a daily 
 | RA-343 | Ascend Energy Services | IRATA Rope Access Electrician | Netherlands | Amsterdam; jack-up vessel electrical work, lifting, rigging and winch support from 14 December 2026 to 3 January 2027 | [source](https://nl.linkedin.com/company/ascend-energy-services) | live | 2026-12-15 |
 | RA-344 | SIA Baltic DIA | IRATA Rope Access Technicians | Germany | Germany-based onshore wind-turbine tower equipment installation and maintenance; exact sites not stated | [source](https://baltic-dia.eu/for-job-seekers/irata-technicians/) | live | 2026-12-15 |
 
+| RA-345 | Partnaire Second Oeuvre | Cordiste | France | Paris; one-month high-access works campaign | [source](https://www.partnaire.fr/nos-offres-d-emploi/paris-cordiste-h-f-2026-12-11-66366/) | live | 2026-12-16 |
+| RA-346 | SARL T.G.H | Cordiste urbain / bâtiment | France | Éguilles; Bouches-du-Rhône urban works | [source](https://candidat.francetravail.fr/offres/recherche/detail/217FMGC) | live | 2026-12-16 |
+
 ## Campaign and availability rules
 
 - Every existing RA ID is already seen: suppress it from future digests unless a verified new hiring episode qualifies below. Never republish merely because publication history is missing.
@@ -528,3 +531,6 @@ This compact background table records only public campaign evidence. Historical 
 
 | RA-343 | 1 | Ascend Energy Services employer LinkedIn update; IRATA Electrician Required Amsterdam 14 December–3 January | 2026-12-15 | 2026-12-15 | unknown | 2026-12-15; open; [employer/recruiter advert with explicit role-specific application instructions](https://nl.linkedin.com/company/ascend-energy-services) | 2026-12-15; [digest](digests/2026-12-15.md) | Distinct Amsterdam jack-up vessel rope-access electrical campaign with a defined 2026-12-14 to 2027-01-03 project window; no reopening claimed |
 | RA-344 | 1 | baltic-dia.eu/for-job-seekers/irata-technicians; BackInJob 999910000000629257 | 2026-12-15 | 2026-12-15 | unknown | 2026-12-15; open; [authorized recruiter advert with explicit active recruitment and application instructions](https://baltic-dia.eu/for-job-seekers/irata-technicians/), corroborated by a [current job-specific mirror](https://www.backinjob.de/Stellenangebote/jobs/hamburg/sia-baltic-dia/seilzugangstechniker-irata-level-1-3-windkraft-service-deutschland-999910000000629257.html) | 2026-12-15; [digest](digests/2026-12-15.md) | Distinct Germany wind-turbine tower service campaign for IRATA Levels 1–3; no reopening claimed |
+
+| RA-345 | 1 | Partnaire offer 66366; France Travail 217NCZY | 2026-12-11 | 2026-12-16 | unknown | 2026-12-16; open; [authorized recruiter advert with active job-specific application process](https://www.partnaire.fr/nos-offres-d-emploi/paris-cordiste-h-f-2026-12-11-66366/) | 2026-12-16; [digest](digests/2026-12-16.md) | Distinct one-month Paris high-access works campaign; client and exact site undisclosed; no reopening claimed |
+| RA-346 | 1 | France Travail 217FMGC | 2026-12-03 | 2026-12-16 | unknown | 2026-12-16; open; [current public-employment-service advert with active job-specific application route](https://candidat.francetravail.fr/offres/recherche/detail/217FMGC) | 2026-12-16; [digest](digests/2026-12-16.md) | Distinct permanent Bouches-du-Rhône urban rope-access building campaign; no reopening claimed |
