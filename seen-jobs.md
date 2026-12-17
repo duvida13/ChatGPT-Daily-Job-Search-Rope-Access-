@@ -1,7 +1,7 @@
 # Seen jobs
 
-Version: **2026-12-16 v1**  
-Stable IDs: **346 distinct records (RA-001–RA-346)**
+Version: **2026-12-18 v1**  
+Stable IDs: **347 distinct records (RA-001–RA-347)**
 
 Background deduplication list used by the scheduled search. This is not a daily publication.
 
@@ -403,6 +403,8 @@ Background deduplication list used by the scheduled search. This is not a daily 
 | RA-345 | Partnaire Second Oeuvre | Cordiste | France | Paris; one-month high-access works campaign | [source](https://www.partnaire.fr/nos-offres-d-emploi/paris-cordiste-h-f-2026-12-11-66366/) | live | 2026-12-16 |
 | RA-346 | SARL T.G.H | Cordiste urbain / bâtiment | France | Éguilles; Bouches-du-Rhône urban works | [source](https://candidat.francetravail.fr/offres/recherche/detail/217FMGC) | live | 2026-12-16 |
 
+| RA-347 | CAN Group | Rope Access NDT Technicians | Romania | Black Sea offshore project; three weeks from 15 January 2027 | [source](https://www.cangroup.net/rope-access-ndt-technicians-2/) | live | 2026-12-18 |
+
 ## Campaign and availability rules
 
 - Every existing RA ID is already seen: suppress it from future digests unless a verified new hiring episode qualifies below. Never republish merely because publication history is missing.
@@ -534,3 +536,5 @@ This compact background table records only public campaign evidence. Historical 
 
 | RA-345 | 1 | Partnaire offer 66366; France Travail 217NCZY | 2026-12-11 | 2026-12-16 | unknown | 2026-12-16; open; [authorized recruiter advert with active job-specific application process](https://www.partnaire.fr/nos-offres-d-emploi/paris-cordiste-h-f-2026-12-11-66366/) | 2026-12-16; [digest](digests/2026-12-16.md) | Distinct one-month Paris high-access works campaign; client and exact site undisclosed; no reopening claimed |
 | RA-346 | 1 | France Travail 217FMGC | 2026-12-03 | 2026-12-16 | unknown | 2026-12-16; open; [current public-employment-service advert with active job-specific application route](https://candidat.francetravail.fr/offres/recherche/detail/217FMGC) | 2026-12-16; [digest](digests/2026-12-16.md) | Distinct permanent Bouches-du-Rhône urban rope-access building campaign; no reopening claimed |
+
+| RA-347 | 1 | CAN Group reference 6B1602; employer path /rope-access-ndt-technicians-2; LinkedIn 4495817668; Rigg-Access 10714 | 2026-12-07 | 2026-12-18 | unknown | 2026-12-18; open; [employer advert with active role-specific application instructions](https://www.cangroup.net/rope-access-ndt-technicians-2/) | 2026-12-18; [digest](digests/2026-12-18.md) | Distinct Black Sea pulsed-eddy-current rope-access NDT project mobilising 2027-01-15 for three weeks; no reopening claimed |
