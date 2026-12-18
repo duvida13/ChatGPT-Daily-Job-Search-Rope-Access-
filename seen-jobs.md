@@ -1,7 +1,7 @@
 # Seen jobs
 
-Version: **2026-12-18 v1**  
-Stable IDs: **347 distinct records (RA-001–RA-347)**
+Version: **2026-12-19 v1**  
+Stable IDs: **349 distinct records (RA-001–RA-349)**
 
 Background deduplication list used by the scheduled search. This is not a daily publication.
 
@@ -405,6 +405,9 @@ Background deduplication list used by the scheduled search. This is not a daily 
 
 | RA-347 | CAN Group | Rope Access NDT Technicians | Romania | Black Sea offshore project; three weeks from 15 January 2027 | [source](https://www.cangroup.net/rope-access-ndt-technicians-2/) | live | 2026-12-18 |
 
+| RA-348 | MOVE Vertical Concepts | Industriekletterer (m/w/d) | Germany | Düsseldorf; private and industrial client work in cleaning, installation, lightning protection, maintenance and inspection | [source](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1000562736-S) | live | 2026-12-19 |
+| RA-349 | Argyll Groundcare Maintenance | Rope Access Technician | United Kingdom | Argyll and surrounding areas; project-based forestry and vegetation-management work | [source](https://uk.indeed.com/viewjob?jk=1a512a5adf3f0999) | live | 2026-12-19 |
+
 ## Campaign and availability rules
 
 - Every existing RA ID is already seen: suppress it from future digests unless a verified new hiring episode qualifies below. Never republish merely because publication history is missing.
@@ -538,3 +541,6 @@ This compact background table records only public campaign evidence. Historical 
 | RA-346 | 1 | France Travail 217FMGC | 2026-12-03 | 2026-12-16 | unknown | 2026-12-16; open; [current public-employment-service advert with active job-specific application route](https://candidat.francetravail.fr/offres/recherche/detail/217FMGC) | 2026-12-16; [digest](digests/2026-12-16.md) | Distinct permanent Bouches-du-Rhône urban rope-access building campaign; no reopening claimed |
 
 | RA-347 | 1 | CAN Group reference 6B1602; employer path /rope-access-ndt-technicians-2; LinkedIn 4495817668; Rigg-Access 10714 | 2026-12-07 | 2026-12-18 | unknown | 2026-12-18; open; [employer advert with active role-specific application instructions](https://www.cangroup.net/rope-access-ndt-technicians-2/) | 2026-12-18; [digest](digests/2026-12-18.md) | Distinct Black Sea pulsed-eddy-current rope-access NDT project mobilising 2027-01-15 for three weeks; no reopening claimed |
+
+| RA-348 | 1 | BA reference 10001-1000562736-S; OproMa 14281189; employer site move-duesseldorf.de | 2026-12-19 | 2026-12-19 | unknown | 2026-12-19; open; [current public-employment-service advert with explicit employer application instructions](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1000562736-S) | 2026-12-19; [digest](digests/2026-12-19.md) | Distinct permanent Düsseldorf industrial-climber recruitment; no reopening claimed |
+| RA-349 | 1 | Indeed jk 1a512a5adf3f0999; LinkedIn 4481555696 | 2026-12-19 | 2026-12-19 | unknown | 2026-12-19; open; [current employer-authored advert with active job-specific application instructions](https://uk.indeed.com/viewjob?jk=1a512a5adf3f0999) | 2026-12-19; [digest](digests/2026-12-19.md) | Distinct Argyll project-based forestry and vegetation-management rope-access recruitment; no reopening claimed |
