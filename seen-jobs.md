@@ -1,7 +1,7 @@
 # Seen jobs
 
-Version: **2026-12-19 v1**  
-Stable IDs: **349 distinct records (RA-001–RA-349)**
+Version: **2026-12-20 v1**  
+Stable IDs: **350 distinct records (RA-001–RA-350)**
 
 Background deduplication list used by the scheduled search. This is not a daily publication.
 
@@ -408,6 +408,8 @@ Background deduplication list used by the scheduled search. This is not a daily 
 | RA-348 | MOVE Vertical Concepts | Industriekletterer (m/w/d) | Germany | Düsseldorf; private and industrial client work in cleaning, installation, lightning protection, maintenance and inspection | [source](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1000562736-S) | live | 2026-12-19 |
 | RA-349 | Argyll Groundcare Maintenance | Rope Access Technician | United Kingdom | Argyll and surrounding areas; project-based forestry and vegetation-management work | [source](https://uk.indeed.com/viewjob?jk=1a512a5adf3f0999) | live | 2026-12-19 |
 
+| RA-350 | Bellini Personal AG / undisclosed client | Industriekletterer (m/w) | Switzerland | Bern-based client; building cleaning, forestry, pest control, stage work, advertising, plant maintenance, civil and infrastructure work across German-speaking Switzerland | [source](https://www.bellini.ch/industriekletterer-m-w/m1133856) | live | 2026-12-20 |
+
 ## Campaign and availability rules
 
 - Every existing RA ID is already seen: suppress it from future digests unless a verified new hiring episode qualifies below. Never republish merely because publication history is missing.
@@ -544,3 +546,5 @@ This compact background table records only public campaign evidence. Historical 
 
 | RA-348 | 1 | BA reference 10001-1000562736-S; OproMa 14281189; employer site move-duesseldorf.de | 2026-12-19 | 2026-12-19 | unknown | 2026-12-19; open; [current public-employment-service advert with explicit employer application instructions](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1000562736-S) | 2026-12-19; [digest](digests/2026-12-19.md) | Distinct permanent Düsseldorf industrial-climber recruitment; no reopening claimed |
 | RA-349 | 1 | Indeed jk 1a512a5adf3f0999; LinkedIn 4481555696 | 2026-12-19 | 2026-12-19 | unknown | 2026-12-19; open; [current employer-authored advert with active job-specific application instructions](https://uk.indeed.com/viewjob?jk=1a512a5adf3f0999) | 2026-12-19; [digest](digests/2026-12-19.md) | Distinct Argyll project-based forestry and vegetation-management rope-access recruitment; no reopening claimed |
+
+| RA-350 | 1 | Bellini M1133856; Jobs & More 11520557 / 1717-11520557 | 2026-12-20 | 2026-12-20 | unknown | 2026-12-20; open; [authorized recruiter advert](https://www.bellini.ch/industriekletterer-m-w/m1133856) with explicit role-specific application instructions and working [online application form](https://www.bellini.ch/jobs-finden/bewerben) | 2026-12-20; [digest](digests/2026-12-20.md) | Distinct Bern-client campaign from RA-063 Lungern; new recruiter reference, different client locality and work scope; no reopening claimed |
