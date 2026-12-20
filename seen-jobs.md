@@ -1,7 +1,7 @@
 # Seen jobs
 
-Version: **2026-12-20 v1**  
-Stable IDs: **350 distinct records (RA-001–RA-350)**
+Version: **2026-12-21 v1**  
+Stable IDs: **351 distinct records (RA-001–RA-351)**
 
 Background deduplication list used by the scheduled search. This is not a daily publication.
 
@@ -410,6 +410,8 @@ Background deduplication list used by the scheduled search. This is not a daily 
 
 | RA-350 | Bellini Personal AG / undisclosed client | Industriekletterer (m/w) | Switzerland | Bern-based client; building cleaning, forestry, pest control, stage work, advertising, plant maintenance, civil and infrastructure work across German-speaking Switzerland | [source](https://www.bellini.ch/industriekletterer-m-w/m1133856) | live | 2026-12-20 |
 
+| RA-351 | Reed / undisclosed engineering-services client | IRATA Rope Access – Mechanical Positions | United Kingdom | Leeds base; permanent industrial and infrastructure projects across northern England involving mechanical, piping, fabrication, welding, fitting and rigging work at height | [source](https://www.reed.com/jobs/irata-rope-access-mechanical-positions-leeds-1365521) | live | 2026-12-21 |
+
 ## Campaign and availability rules
 
 - Every existing RA ID is already seen: suppress it from future digests unless a verified new hiring episode qualifies below. Never republish merely because publication history is missing.
@@ -548,3 +550,5 @@ This compact background table records only public campaign evidence. Historical 
 | RA-349 | 1 | Indeed jk 1a512a5adf3f0999; LinkedIn 4481555696 | 2026-12-19 | 2026-12-19 | unknown | 2026-12-19; open; [current employer-authored advert with active job-specific application instructions](https://uk.indeed.com/viewjob?jk=1a512a5adf3f0999) | 2026-12-19; [digest](digests/2026-12-19.md) | Distinct Argyll project-based forestry and vegetation-management rope-access recruitment; no reopening claimed |
 
 | RA-350 | 1 | Bellini M1133856; Jobs & More 11520557 / 1717-11520557 | 2026-12-20 | 2026-12-20 | unknown | 2026-12-20; open; [authorized recruiter advert](https://www.bellini.ch/industriekletterer-m-w/m1133856) with explicit role-specific application instructions and working [online application form](https://www.bellini.ch/jobs-finden/bewerben) | 2026-12-20; [digest](digests/2026-12-20.md) | Distinct Bern-client campaign from RA-063 Lungern; new recruiter reference, different client locality and work scope; no reopening claimed |
+
+| RA-351 | 1 | Reed X3-1365521; jobs.co.uk alias 72a19651-e6c5-421b-a48f-58f6fbae059a | 2026-12-21 | 2026-12-21 | unknown | 2026-12-21; open; [authorized recruiter advert](https://www.reed.com/jobs/irata-rope-access-mechanical-positions-leeds-1365521) with active role-specific Apply now control and permanent-job details | 2026-12-21; [digest](digests/2026-12-21.md) | Distinct permanent Leeds/northern-England mechanical rope-access campaign; no reopening claimed |
