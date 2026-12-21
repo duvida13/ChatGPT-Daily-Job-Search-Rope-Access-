@@ -1,7 +1,7 @@
 # Seen jobs
 
-Version: **2026-12-21 v1**  
-Stable IDs: **351 distinct records (RA-001–RA-351)**
+Version: **2026-12-22 v1**  
+Stable IDs: **354 distinct records (RA-001–RA-354)**
 
 Background deduplication list used by the scheduled search. This is not a daily publication.
 
@@ -412,6 +412,12 @@ Background deduplication list used by the scheduled search. This is not a daily 
 
 | RA-351 | Reed / undisclosed engineering-services client | IRATA Rope Access – Mechanical Positions | United Kingdom | Leeds base; permanent industrial and infrastructure projects across northern England involving mechanical, piping, fabrication, welding, fitting and rigging work at height | [source](https://www.reed.com/jobs/irata-rope-access-mechanical-positions-leeds-1365521) | live | 2026-12-21 |
 
+| RA-352 | KAEFER Technik und Service GmbH | Industriekletterer / Höhenarbeiter (w/m/d) | Germany | Bremen team; industrial height work mainly in northern Germany and also Germany-wide | [source](https://jobs.kaefer.com/5196-industriekletterer-hoehenarbeiter-w-m-d/de/job.html) | live | 2026-12-22 |
+
+| RA-353 | Hausbetreuung Attensam GmbH | Höhenarbeiter:in für Taubenabwehr | Austria | Vienna and surrounding area; rope-access pigeon-control installation, maintenance and minor repair work | [source](https://www.attensam.at/karriere/l5uilfd4ogspsxq6fa893mcx6vzebqu/) | live | 2026-12-22 |
+
+| RA-354 | Griehser GmbH | Industriekletterer / Höhenarbeiter (m/w/x) | Austria | Wiener Neudorf; wind-turbine work, fall-protection installation and co-training assignments | [source](https://griehser.at/portfolio-item/industriekletterer-vollzeit/) | live | 2026-12-22 |
+
 ## Campaign and availability rules
 
 - Every existing RA ID is already seen: suppress it from future digests unless a verified new hiring episode qualifies below. Never republish merely because publication history is missing.
@@ -552,3 +558,9 @@ This compact background table records only public campaign evidence. Historical 
 | RA-350 | 1 | Bellini M1133856; Jobs & More 11520557 / 1717-11520557 | 2026-12-20 | 2026-12-20 | unknown | 2026-12-20; open; [authorized recruiter advert](https://www.bellini.ch/industriekletterer-m-w/m1133856) with explicit role-specific application instructions and working [online application form](https://www.bellini.ch/jobs-finden/bewerben) | 2026-12-20; [digest](digests/2026-12-20.md) | Distinct Bern-client campaign from RA-063 Lungern; new recruiter reference, different client locality and work scope; no reopening claimed |
 
 | RA-351 | 1 | Reed X3-1365521; jobs.co.uk alias 72a19651-e6c5-421b-a48f-58f6fbae059a | 2026-12-21 | 2026-12-21 | unknown | 2026-12-21; open; [authorized recruiter advert](https://www.reed.com/jobs/irata-rope-access-mechanical-positions-leeds-1365521) with active role-specific Apply now control and permanent-job details | 2026-12-21; [digest](digests/2026-12-21.md) | Distinct permanent Leeds/northern-England mechanical rope-access campaign; no reopening claimed |
+
+| RA-352 | 1 | KAEFER job 5196 | 2026-12-22 | 2026-12-22 | unknown | 2026-12-22; open; [direct employer advert](https://jobs.kaefer.com/5196-industriekletterer-hoehenarbeiter-w-m-d/de/job.html) and working [job-specific application form](https://jobs.kaefer.com/jobs/5196-industriekletterer-hoehenarbeiter-w-m-d/job_application/new) | 2026-12-22; [digest](digests/2026-12-22.md) | Distinct Bremen/northern-Germany industrial height-work campaign; no reopening claimed |
+
+| RA-353 | 1 | Attensam career slug l5uilfd4ogspsxq6fa893mcx6vzebqu; onlyfy application nbgtkf0k7umhcuhagk75dq0gytfd9v | 2026-12-22 | 2026-12-22 | unknown | 2026-12-22; open; [direct employer advert](https://www.attensam.at/karriere/l5uilfd4ogspsxq6fa893mcx6vzebqu/) and [job-specific application form](https://attensam.onlyfy.jobs/application/en/apply/nbgtkf0k7umhcuhagk75dq0gytfd9v) explicitly stating applications remain open | 2026-12-22; [digest](digests/2026-12-22.md) | Distinct Vienna pigeon-control rope-access campaign; no reopening claimed |
+
+| RA-354 | 1 | Griehser portfolio slug industriekletterer-vollzeit | 2026-12-22 | 2026-12-22 | unknown | 2026-12-22; open; [direct employer advert](https://griehser.at/portfolio-item/industriekletterer-vollzeit/) with active role-specific instructions and working [application form](https://griehser.at/bewerben/) | 2026-12-22; [digest](digests/2026-12-22.md) | Distinct Wiener Neudorf full-time height-work campaign; no reopening claimed |
