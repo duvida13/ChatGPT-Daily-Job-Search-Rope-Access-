@@ -1,7 +1,7 @@
 # Seen jobs
 
-Version: **2026-12-22 v1**  
-Stable IDs: **354 distinct records (RA-001–RA-354)**
+Version: **2026-12-23 v1**  
+Stable IDs: **356 distinct records (RA-001–RA-356)**
 
 Background deduplication list used by the scheduled search. This is not a daily publication.
 
@@ -418,6 +418,10 @@ Background deduplication list used by the scheduled search. This is not a daily 
 
 | RA-354 | Griehser GmbH | Industriekletterer / Höhenarbeiter (m/w/x) | Austria | Wiener Neudorf; wind-turbine work, fall-protection installation and co-training assignments | [source](https://griehser.at/portfolio-item/industriekletterer-vollzeit/) | live | 2026-12-22 |
 
+| RA-355 | InVerticale | Muratore su fune | Italy | Vicenza, Verona, Brescia, Forlì and Cesena; civil and industrial building renovation, maintenance and safety work by rope | [source](https://www.inverticale.it/lavora-con-noi) | live | 2026-12-23 |
+
+| RA-356 | Rigger Italia | Tecnico Specializzato | Italy | Assago/Milan area; rope-access building and industrial maintenance, video inspection and thermography | [source](https://www.riggeritalia.com/jobs/jobs-tecnico) | live | 2026-12-23 |
+
 ## Campaign and availability rules
 
 - Every existing RA ID is already seen: suppress it from future digests unless a verified new hiring episode qualifies below. Never republish merely because publication history is missing.
@@ -564,3 +568,7 @@ This compact background table records only public campaign evidence. Historical 
 | RA-353 | 1 | Attensam career slug l5uilfd4ogspsxq6fa893mcx6vzebqu; onlyfy application nbgtkf0k7umhcuhagk75dq0gytfd9v | 2026-12-22 | 2026-12-22 | unknown | 2026-12-22; open; [direct employer advert](https://www.attensam.at/karriere/l5uilfd4ogspsxq6fa893mcx6vzebqu/) and [job-specific application form](https://attensam.onlyfy.jobs/application/en/apply/nbgtkf0k7umhcuhagk75dq0gytfd9v) explicitly stating applications remain open | 2026-12-22; [digest](digests/2026-12-22.md) | Distinct Vienna pigeon-control rope-access campaign; no reopening claimed |
 
 | RA-354 | 1 | Griehser portfolio slug industriekletterer-vollzeit | 2026-12-22 | 2026-12-22 | unknown | 2026-12-22; open; [direct employer advert](https://griehser.at/portfolio-item/industriekletterer-vollzeit/) with active role-specific instructions and working [application form](https://griehser.at/bewerben/) | 2026-12-22; [digest](digests/2026-12-22.md) | Distinct Wiener Neudorf full-time height-work campaign; no reopening claimed |
+
+| RA-355 | 1 | InVerticale careers page / muratore-su-fune section | 2026-12-23 | 2026-12-23 | unknown | 2026-12-23; open; [direct employer vacancy](https://www.inverticale.it/lavora-con-noi) with explicit active role-specific email application instructions | 2026-12-23; [digest](digests/2026-12-23.md) | Distinct multi-location rope-access mason campaign in northern and central Italy; no reopening claimed |
+
+| RA-356 | 1 | Rigger Italia jobs-tecnico; jobs-at-rigger-italia alias | 2026-12-23 | 2026-12-23 | unknown | 2026-12-23; open; [direct employer job page](https://www.riggeritalia.com/jobs/jobs-tecnico) with an active job-specific candidature control and stated employer application address | 2026-12-23; [digest](digests/2026-12-23.md) | Distinct full-time specialised rope-access technician campaign in the Milan area; no reopening claimed |
