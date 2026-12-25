@@ -1,7 +1,7 @@
 # Seen jobs
 
-Version: **2026-12-25 v1**  
-Stable IDs: **361 distinct records (RA-001–RA-361)**
+Version: **2026-12-26 v1**  
+Stable IDs: **365 distinct records (RA-001–RA-365)**
 
 Background deduplication list used by the scheduled search. This is not a daily publication.
 
@@ -176,7 +176,7 @@ Background deduplication list used by the scheduled search. This is not a daily 
 | RA-165 | ProAccess | Reptekniker | Sweden | Uddevalla/Stenungsund base; Sweden-wide travel | [source](https://proaccess.se/jobba-som-reptekniker/) | live | 2026-10-04 |
 | RA-166 | Sofitex Wiltz | Mécanicien industriel (H/F) | Luxembourg | Clervaux; northern Luxembourg client sites | [source](https://www.sofitex.lu/offres-emploi/offre/?uid=MZEI9KTOG918) | live | 2026-09-24 |
 
-| RA-167 | Swire Renewable Energy | L3 Armour Edge Technician | Sweden | Halmstad and Hyltebruk; onward Swedish sites | [source](https://jobs.swire-re.com/o/l3-amour-edge-technician) | live | 2026-09-25 |
+| RA-167 | Swire Renewable Energy | L3 Armour Edge Technician | Sweden | Halmstad and Hyltebruk; onward Swedish sites | [source](https://jobs.swire-re.com/o/l3-amour-edge-technician) | closed/project-window-ended | 2026-12-26 |
 | RA-168 | CAN Group | Rope Access Radiographer | United Kingdom | UK offshore; Aberdeen recruitment channel | [source](https://uk.linkedin.com/jobs/view/rope-access-radiographer-at-can-group-4461227403) | live | 2026-09-21 |
 | RA-169 | Swire Renewable Energy | Blade D Technicians | United Kingdom / Europe | UK offshore/onshore and EU projects | [source](https://jobs.swire-re.com/o/blade-d-technicians) | live | 2026-09-21 |
 | RA-170 | Swire Renewable Energy | Offshore Mechanical Commissioning Technician | Germany / Netherlands | Schleswig-Holstein and Middenmeer; offshore rotation | [source](https://jobs.swire-re.com/o/offshore-mechanical-commissioning-technician) | live | 2026-09-22 |
@@ -429,6 +429,11 @@ Background deduplication list used by the scheduled search. This is not a daily 
 | RA-360 | S.C.E. Sky Sistem Team SRL | Alpinist utilitar | Romania | One full-time, permanent construction/installation-sector utility-climber post in Alexandria | [source](https://mediere.anofm.ro/app/module/mediere/job/3447772) | live | 2026-12-25 |
 | RA-361 | SOLO SRL | Alpinist utilitar | Romania | Three newly created full-time, permanent work-at-height posts in Brașov | [source](https://mediere.anofm.ro/app/module/mediere/job/3459999) | live | 2026-12-25 |
 
+| RA-362 | BUCHEN EnergyServices GmbH | Aufsichtsführender Höhenarbeiter / Industriekletterer (m/w/d) | Germany | Herne base; permanent supervision and planning of industrial rope-access work across Germany and Europe | [source](https://remondis-karriere.de/gewerblich/jobs/aufsichtsfuehrender-hoehenarbeiter-industriekletterer-m-w-d/06528467-145e-442d-9747-94ef5bf39553) | live | 2026-12-26 |
+| RA-363 | Red Sky Resourcing Ltd / undisclosed refinery client | IRATA Rope Access Coded Welder | United Kingdom | Near Pembroke, Wales; 20 coded welders for six-week refinery shutdown from 2027-02-15 | [source](https://www.jobs.service.gov.uk/jobs/6b297a27075203bf509c8776) | live | 2026-12-26 |
+| RA-364 | Alpha Recruitment / undisclosed client | IRATA Level 3 Supervisor (Midlands) | United Kingdom | Nottingham, Sheffield and Derby area; permanent industrial cleaning and coatings role with UK travel | [source](https://jobs.alphajobs.net/job/irata-level-3-supervisor-(midlands)-1430.aspx) | live | 2026-12-26 |
+| RA-365 | Think Access Group | IRATA Level 3 Trainer (3T) | United Kingdom | Bootle, Liverpool; permanent trainer for new rope-access training centre | [source](https://thinkaccess.co.uk/work-for-us/) | live | 2026-12-26 |
+
 ## Campaign and availability rules
 
 - Every existing RA ID is already seen: suppress it from future digests unless a verified new hiring episode qualifies below. Never republish merely because publication history is missing.
@@ -582,13 +587,13 @@ This compact background table records only public campaign evidence. Historical 
 
 | RA-180 | 1 | BRAND advert 325; English advert 356 | unknown | 2026-09-26 | 2026-12-24; [employer marks advert offline](https://www.beis.com/nl/career/detail/325) | 2026-12-24; closed; [Dutch advert](https://www.beis.com/nl/career/detail/325) and [English equivalent](https://www.beis.com/nl/career/detail/356) marked offline | unknown | No reopening evidence |
 
-| RA-035 | 1 | Indeed jk 25a9063aa2529d3f | unknown | unknown | unknown | 2026-12-25; unverified; [historical advert](https://be.indeed.com/viewjob?jk=25a9063aa2529d3f) blocked; distinct January L2/L3 intake recorded separately | unknown | No reopening verified |
+| RA-035 | 1 | Indeed jk 25a9063aa2529d3f | unknown | unknown | unknown | 2026-12-26; unverified; [historical advert](https://be.indeed.com/viewjob?jk=25a9063aa2529d3f) blocked; distinct January L2/L3 intake recorded separately | unknown | No reopening verified |
 
-| RA-060 | 1 | Teamtailor job 6921840 | unknown | unknown | unknown | 2026-12-25; unverified; [exact advert](https://career.ropeaccess.se/jobs/6921840-blade-repair-technicians-2026) inaccessible | unknown | No reopening verified |
+| RA-060 | 1 | Teamtailor job 6921840 | unknown | unknown | unknown | 2026-12-26; unverified; [exact advert](https://career.ropeaccess.se/jobs/6921840-blade-repair-technicians-2026) inaccessible | unknown | No reopening verified |
 
-| RA-102 | 1 | dasteam DVJmzmJTURESWP737yyWPW; possible same-campaign advert x0iovp | unknown | unknown | unknown | 2026-12-25; unverified; [historical advert](https://team.jobs/stellen/gebaeudereiniger-in/cordiste-vitreux-%28h-f-d%29/DVJmzmJTURESWP737yyWPW) inaccessible; [current Lausanne listing](https://team.jobs/stellen/geruestmonteur-geruestbauer-polybauer/cordiste-vitreux-%28h-f-d%29/Db9C4voxxRNE4sv4nWxwxR) does not establish a distinct intake | unknown | No reopening verified |
+| RA-102 | 1 | dasteam DVJmzmJTURESWP737yyWPW; possible same-campaign advert x0iovp | unknown | unknown | unknown | 2026-12-26; unverified; [historical advert](https://team.jobs/stellen/gebaeudereiniger-in/cordiste-vitreux-%28h-f-d%29/DVJmzmJTURESWP737yyWPW) inaccessible; [current Lausanne listing](https://team.jobs/stellen/geruestmonteur-geruestbauer-polybauer/cordiste-vitreux-%28h-f-d%29/Db9C4voxxRNE4sv4nWxwxR) does not establish a distinct intake | unknown | No reopening verified |
 
-| RA-158 | 1 | Indeed jk 13d56a257f5d065b | unknown | unknown | unknown | 2026-12-25; unverified; [exact advert](https://lu.indeed.com/viewjob?jk=13d56a257f5d065b) inaccessible | unknown | No reopening verified |
+| RA-158 | 1 | Indeed jk 13d56a257f5d065b | unknown | unknown | unknown | 2026-12-26; unverified; [exact advert](https://lu.indeed.com/viewjob?jk=13d56a257f5d065b) inaccessible | unknown | No reopening verified |
 
 | RA-357 | 1 | Teamtailor 8695355; LinkedIn 4487843092; recruitment post 7525859371390746624 | 2026-12-24 | 2026-12-24 | unknown | 2026-12-24; open; [employer ATS advert](https://groupena.teamtailor.com/jobs/8695355-technicien-cordiste-h-f) and active job-specific email instructions in the recruitment post | 2026-12-24; [digest](digests/2026-12-24.md) | Separate January 2027 intake: two IRATA 2/3-only hires; distinct from immediate-start BTH welder/roofer recruitment accepting Level 1. No reopening claimed. |
 
@@ -596,3 +601,24 @@ This compact background table records only public campaign evidence. Historical 
 | RA-359 | 1 | ANOFM 3459092; COR 711920; CautăJob 3459092 | 2026-12-25 | 2026-12-25 | unknown | 2026-12-25; open; [public employment-service advert](https://mediere.anofm.ro/app/module/mediere/job/3459092) and [observed mirror with employer email instructions](https://www.cautajob.ro/loc-de-munca/alpinist-utilitar-anofm-3459092); deadline 2027-03-31 | 2026-12-25; [digest](digests/2026-12-25.md) | Three newly created utility-climber posts in Ilfov, distinct from the Bucharest Sector 4 coordinator role RA-066. |
 | RA-360 | 1 | ANOFM 3447772; COR 711920; CautăJob 3447772 | 2026-12-25 | 2026-12-25 | unknown | 2026-12-25; open; [public employment-service advert](https://mediere.anofm.ro/app/module/mediere/job/3447772) and [observed mirror with employer email instructions](https://www.cautajob.ro/loc-de-munca/alpinist-utilitar-anofm-3447772); deadline 2027-03-16 | 2026-12-25; [digest](digests/2026-12-25.md) | First recorded Alexandria utility-climber campaign for this employer; no reopening claimed. |
 | RA-361 | 1 | ANOFM 3459999; COR 711920; CautăJob 3459999 | 2026-12-25 | 2026-12-25 | unknown | 2026-12-25; open; [public employment-service advert](https://mediere.anofm.ro/app/module/mediere/job/3459999) and [observed mirror with employer email instructions](https://www.cautajob.ro/loc-de-munca/alpinist-utilitar-anofm-3459999); deadline 2027-01-31 | 2026-12-25; [digest](digests/2026-12-25.md) | Distinct three-post Brașov intake for SOLO SRL. |
+
+| RA-013 | 1 | Historical canonical advert | unknown | unknown | unknown | 2026-12-26; unverified; [exact advert](https://careers.sonomatic.com/jobs/8108067-level-3-rope-access-technician) did not expose a verifiable current listing | unknown | No reopening verified |
+
+| RA-027 | 1 | Historical canonical advert | unknown | unknown | unknown | 2026-12-26; unverified; [exact advert](https://portal.oproma.de/jobs/industriekletterer-all-genders-rotorblattreparaturen-ID-5909183) did not expose a verifiable current listing | unknown | No reopening verified |
+
+| RA-055 | 1 | Historical canonical advert | unknown | unknown | unknown | 2026-12-26; unverified; [exact advert](https://jobs.swire-re.com/o/rope-access-ndt-technicians) did not expose a verifiable current listing | unknown | No reopening verified |
+
+| RA-062 | 1 | Historical canonical advert | unknown | unknown | unknown | 2026-12-26; unverified; [exact advert](https://www.team.jobs/en/job-offers/zimmermann/cordiste-irata-3-%28h-f-d%29/90473) did not expose a verifiable current listing | unknown | No reopening verified |
+
+| RA-146 | 1 | Historical canonical advert | unknown | unknown | unknown | 2026-12-26; unverified; [exact advert](https://uk.linkedin.com/jobs/view/multi-skilled-rope-access-technicians-at-can-group-4464340362) did not expose a verifiable current listing | unknown | No reopening verified |
+
+| RA-188 | 1 | Historical canonical advert | unknown | unknown | unknown | 2026-12-26; unverified; [exact advert](https://dywidag.bamboohr.com/careers/796) did not expose a verifiable current listing | unknown | No reopening verified |
+
+| RA-244 | 1 | Historical canonical advert | unknown | unknown | unknown | 2026-12-26; unverified; [exact advert](https://careers.uk.altradservices.com/vacancies/2176/rope-access-sprayers.html) did not expose a verifiable current listing | unknown | No reopening verified |
+
+| RA-167 | 1 | Swire /l3-amour-edge-technician | unknown | unknown | 2026-12-26; listed project ended in September; [employer advert](https://jobs.swire-re.com/o/l3-amour-edge-technician) | 2026-12-26; campaign window ended; no evidence of a current intake for this project | unknown | No reopening evidence |
+
+| RA-362 | 1 | REMONDIS/BUCHEN requisition 176908; BA 14332-00002f2a88c001; OPROMA 11531237; BUCHEN careers offer 571194e8-5d2c-40bc-b773-d590df7451a5 | 2026-12-26 | 2026-12-26 | unknown | 2026-12-26; open; [group ATS advert and application form](https://remondis-karriere.de/gewerblich/jobs/aufsichtsfuehrender-hoehenarbeiter-industriekletterer-m-w-d/06528467-145e-442d-9747-94ef5bf39553) | 2026-12-26; [digest](digests/2026-12-26.md) | Distinct industrial rope-access supervision requisition in Herne. |
+| RA-363 | 1 | UK Work Hub 6b297a27075203bf509c8776 | 2026-12-26 | 2026-12-26 | unknown | 2026-12-26; open; [authorized recruiter advert with role-specific CV instructions](https://www.jobs.service.gov.uk/jobs/6b297a27075203bf509c8776); deadline 2027-01-20 | 2026-12-26; [digest](digests/2026-12-26.md) | Distinct refinery shutdown; 20 coded welders for a six-week structural-steel scope. |
+| RA-364 | 1 | Alpha requisition 1430 | 2026-12-26 | 2026-12-26 | unknown | 2026-12-26; open; [recruiter advert with role-specific CV instructions](https://jobs.alphajobs.net/job/irata-level-3-supervisor-(midlands)-1430.aspx) | 2026-12-26; [digest](digests/2026-12-26.md) | Permanent Midlands industrial cleaning and coatings supervision role; no identified prior campaign. |
+| RA-365 | 1 | Employer careers page /work-for-us/; Bootle trainer vacancy | 2026-12-26 | 2026-12-26 | unknown | 2026-12-26; open; [employer advert with role-specific CV instructions](https://thinkaccess.co.uk/work-for-us/) | 2026-12-26; [digest](digests/2026-12-26.md) | Specific Bootle training-centre role, distinct from industrial clean-down RA-342. |
