@@ -2,6 +2,6 @@
 
 European rope-access and height-access vacancies, organised by country.
 
-Latest: [digests/2026-12-26.md](digests/2026-12-26.md)
+Latest: [digests/2026-12-27.md](digests/2026-12-27.md)
 
 Older publications: [digests/](digests/)
