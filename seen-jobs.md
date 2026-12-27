@@ -1,7 +1,7 @@
 # Seen jobs
 
-Version: **2026-12-27 v1**  
-Stable IDs: **367 distinct records (RA-001–RA-367)**
+Version: **2026-12-28 v1**  
+Stable IDs: **369 distinct records (RA-001–RA-369)**
 
 Background deduplication list used by the scheduled search. This is not a daily publication.
 
@@ -84,7 +84,7 @@ Background deduplication list used by the scheduled search. This is not a daily 
 | RA-075 | Dreamwork Solutions | Tilkomstteknikere søkes – Spennende oppdrag i høyden! | Norway | Norway, onshore/offshore | [source](https://www.finn.no/452673357) | expired | 2026-09-11 |
 | RA-076 | StS-ISONOR | Tilkomstteknikere og sikringsledere | Norway | Norway | [source](https://www.stsisonor.com/karriere/ledige-stillinger/tilkomstteknikere-og-sikringsledere-7400922/) | live | 2026-10-03 |
 | RA-077 | SafeReach AB | Rope Access technician candidate pool | Sweden | Stockholm / Sweden-wide | [source](https://safereach.se/jobba-hos-oss/) | generic-pool/not-active | 2026-09-25 |
-| RA-078 | Altrad Alpha Recruitment | IRATA Level 3 Blade Repair – Team Leads & Assistants | Denmark | Denmark | [source](https://www.linkedin.com/posts/atrad-alpha-recruitment_hiring-now-irata-level-3-blade-repair-activity-7454488617739141120-D_hw) | needs-revalidation | 2026-08-12 |
+| RA-078 | Altrad Alpha Recruitment | IRATA Level 3 Blade Repair – Team Leads & Assistants | Denmark | Denmark | [source](https://www.linkedin.com/posts/atrad-alpha-recruitment_hiring-now-irata-level-3-blade-repair-activity-7454488617739141120-D_hw) | closed/project-window-ended | 2026-12-28 |
 | RA-079 | Altrad Alpha Recruitment | Blade Technicians L1, L2, L3 – Cat 4–5 Repairs | Denmark | Denmark | [source](https://www.linkedin.com/posts/victoria-brooke-b47ab320_hiring-now-blade-technicians-l1-l2-l3-activity-7408612709656584193-Jsaw) | needs-revalidation | 2026-08-12 |
 | RA-080 | Global Wind Service | Complex Blade Repair Technicians | Denmark | Fredericia / worldwide projects | [source](https://jobsinenglish.dk/ads/global-wind-service-complex-blade-repair-technicians-20260211/) | expired | 2026-09-20 |
 | RA-081 | Swire Renewable Energy | Blade Technician Season 2026 | Europe / multiple countries | Denmark, Poland, Sweden, Netherlands, UK and other European sites | [source](https://jobs.swire-re.com/o/blade-technician-season-2026) | live | 2026-10-06 |
@@ -435,6 +435,8 @@ Background deduplication list used by the scheduled search. This is not a daily 
 | RA-365 | Think Access Group | IRATA Level 3 Trainer (3T) | United Kingdom | Bootle, Liverpool; permanent trainer for new rope-access training centre | [source](https://thinkaccess.co.uk/work-for-us/) | live | 2026-12-26 |
 | RA-366 | Synergie Jobs Wallonie Construct / undisclosed client | Chef d’équipe cordiste / cordiste qualifié | Belgium | Nivelles area; early-2027 building renovation on ropes, including masonry, flat roofs and façades | [source](https://www.synergiejobs.be/fr/jobs/6b17cad715fd06239b6c59ce/chef-d%27equipe-cordiste-cordiste-qualifie/) | live | 2026-12-27 |
 | RA-367 | Alkana Sàrl | Technicien·ne cordiste / formateur·trice | Switzerland | Saint-Maurice, Valais; early-2027 rope operations, technical training and fall protection | [source](https://jobsmore.ch/emploi/un-e-technicien-ne-cordiste-formateur-trice-405770.html) | live | 2026-12-27 |
+| RA-368 | Select Access | Height Safety Systems Installer | Ireland | Baldonnell, Dublin 22 base; nationwide client sites; rooftop access and fall-protection installations | [source](https://selectaccess.ie/vacancy-height-safety-systems-installer/) | live | 2026-12-28 |
+| RA-369 | Alpha Recruitment / undisclosed client | IRATA Level 3 Supervisor | United Kingdom | Scunthorpe base; nationwide industrial maintenance, shutdowns and outages | [source](https://jobs.alphajobs.net/job/irata-level-3-supervisor-scunthorpe-1375.aspx) | live | 2026-12-28 |
 
 ## Campaign and availability rules
 
@@ -589,13 +591,13 @@ This compact background table records only public campaign evidence. Historical 
 
 | RA-180 | 1 | BRAND advert 325; English advert 356 | unknown | 2026-09-26 | 2026-12-24; [employer marks advert offline](https://www.beis.com/nl/career/detail/325) | 2026-12-24; closed; [Dutch advert](https://www.beis.com/nl/career/detail/325) and [English equivalent](https://www.beis.com/nl/career/detail/356) marked offline | unknown | No reopening evidence |
 
-| RA-035 | 1 | Indeed jk 25a9063aa2529d3f | unknown | unknown | unknown | 2026-12-27; unverified; [historical advert](https://be.indeed.com/viewjob?jk=25a9063aa2529d3f) blocked; distinct January L2/L3 intake recorded separately | unknown | No reopening verified |
+| RA-035 | 1 | Indeed jk 25a9063aa2529d3f | unknown | unknown | unknown | 2026-12-28; unverified; [historical advert](https://be.indeed.com/viewjob?jk=25a9063aa2529d3f) blocked; distinct January L2/L3 intake recorded separately | unknown | No reopening verified |
 
-| RA-060 | 1 | Teamtailor job 6921840 | unknown | unknown | unknown | 2026-12-27; unverified; [exact advert](https://career.ropeaccess.se/jobs/6921840-blade-repair-technicians-2026) inaccessible | unknown | No reopening verified |
+| RA-060 | 1 | Teamtailor job 6921840 | unknown | unknown | unknown | 2026-12-28; unverified; [exact advert](https://career.ropeaccess.se/jobs/6921840-blade-repair-technicians-2026) inaccessible | unknown | No reopening verified |
 
-| RA-102 | 1 | dasteam DVJmzmJTURESWP737yyWPW; possible same-campaign advert x0iovp | unknown | unknown | unknown | 2026-12-27; unverified; [historical advert](https://team.jobs/stellen/gebaeudereiniger-in/cordiste-vitreux-%28h-f-d%29/DVJmzmJTURESWP737yyWPW) inaccessible; [current Lausanne listing](https://team.jobs/stellen/geruestmonteur-geruestbauer-polybauer/cordiste-vitreux-%28h-f-d%29/Db9C4voxxRNE4sv4nWxwxR) does not establish a distinct intake | unknown | No reopening verified |
+| RA-102 | 1 | dasteam DVJmzmJTURESWP737yyWPW; possible same-campaign advert x0iovp | unknown | unknown | unknown | 2026-12-28; unverified; [historical advert](https://team.jobs/stellen/gebaeudereiniger-in/cordiste-vitreux-%28h-f-d%29/DVJmzmJTURESWP737yyWPW) inaccessible; [current Lausanne listing](https://team.jobs/stellen/geruestmonteur-geruestbauer-polybauer/cordiste-vitreux-%28h-f-d%29/Db9C4voxxRNE4sv4nWxwxR) does not establish a distinct intake | unknown | No reopening verified |
 
-| RA-158 | 1 | Indeed jk 13d56a257f5d065b | unknown | unknown | unknown | 2026-12-27; unverified; [exact advert](https://lu.indeed.com/viewjob?jk=13d56a257f5d065b) inaccessible | unknown | No reopening verified |
+| RA-158 | 1 | Indeed jk 13d56a257f5d065b | unknown | unknown | unknown | 2026-12-28; unverified; [exact advert](https://lu.indeed.com/viewjob?jk=13d56a257f5d065b) inaccessible | unknown | No reopening verified |
 
 | RA-357 | 1 | Teamtailor 8695355; LinkedIn 4487843092; recruitment post 7525859371390746624 | 2026-12-24 | 2026-12-24 | unknown | 2026-12-24; open; [employer ATS advert](https://groupena.teamtailor.com/jobs/8695355-technicien-cordiste-h-f) and active job-specific email instructions in the recruitment post | 2026-12-24; [digest](digests/2026-12-24.md) | Separate January 2027 intake: two IRATA 2/3-only hires; distinct from immediate-start BTH welder/roofer recruitment accepting Level 1. No reopening claimed. |
 
@@ -608,9 +610,9 @@ This compact background table records only public campaign evidence. Historical 
 
 | RA-027 | 1 | Historical canonical advert | unknown | unknown | unknown | 2026-12-26; unverified; [exact advert](https://portal.oproma.de/jobs/industriekletterer-all-genders-rotorblattreparaturen-ID-5909183) did not expose a verifiable current listing | unknown | No reopening verified |
 
-| RA-055 | 1 | Historical canonical advert | unknown | unknown | unknown | 2026-12-27; unverified; [exact advert](https://jobs.swire-re.com/o/rope-access-ndt-technicians) did not expose a verifiable current listing | unknown | No reopening verified |
+| RA-055 | 1 | Historical canonical advert | unknown | unknown | unknown | 2026-12-28; unverified; [exact advert](https://jobs.swire-re.com/o/rope-access-ndt-technicians) did not expose a verifiable current listing | unknown | No reopening verified |
 
-| RA-062 | 1 | Historical canonical advert | unknown | unknown | unknown | 2026-12-27; unverified; [exact advert](https://www.team.jobs/en/job-offers/zimmermann/cordiste-irata-3-%28h-f-d%29/90473) did not expose a verifiable current listing | unknown | No reopening verified |
+| RA-062 | 1 | Historical canonical advert | unknown | unknown | unknown | 2026-12-28; unverified; [exact advert](https://www.team.jobs/en/job-offers/zimmermann/cordiste-irata-3-%28h-f-d%29/90473) did not expose a verifiable current listing | unknown | No reopening verified |
 
 | RA-146 | 1 | Historical canonical advert | unknown | unknown | unknown | 2026-12-26; unverified; [exact advert](https://uk.linkedin.com/jobs/view/multi-skilled-rope-access-technicians-at-can-group-4464340362) did not expose a verifiable current listing | unknown | No reopening verified |
 
@@ -630,3 +632,7 @@ This compact background table records only public campaign evidence. Historical 
 | RA-266 | 1 | LinkedIn 4458889054 | unknown | unknown | unknown | 2026-12-27; LinkedIn no longer accepts applications for the [exact advert](https://dk.linkedin.com/jobs/view/special-project-technicians-offshore-heavy-lift-rotation-work-at-connected-wind-services-danmark-4458889054); employer-wide recruitment does not verify this campaign | unknown | No reopening verified |
 | RA-366 | 1 | Synergie requisition 6b17cad715fd06239b6c59ce | 2026-12-27 | 2026-12-27 | unknown | 2026-12-27; open; [recruiter advert and job-specific application form](https://www.synergiejobs.be/fr/jobs/6b17cad715fd06239b6c59ce/chef-d%27equipe-cordiste-cordiste-qualifie/) | 2026-12-27; [digest](digests/2026-12-27.md) | New early-2027 Nivelles renovation intake; distinct from RA-252 in Manhay. |
 | RA-367 | 1 | Job-Room 73805970-5801-4fd9-8c22-5e0a723e7924; JobsSwitzerland 9bd582fc-6f2b-408d-a041-0b9cadbe0ec7; Jobsmore 405770; Indeed c61f0942ec43dc49 | 2026-12-27 | 2026-12-27 | unknown | 2026-12-27; open; [advert with employer instructions](https://jobsswitzerland.ch/fr/jobs/9bd582fc-6f2b-408d-a041-0b9cadbe0ec7) and [job-specific form](https://jobsmore.ch/emploi/un-e-technicien-ne-cordiste-formateur-trice-405770.html); [Job-Room listing](https://www.job-room.ch/job-search/73805970-5801-4fd9-8c22-5e0a723e7924) not rendered | 2026-12-27; [digest](digests/2026-12-27.md) | Distinct early-2027 hybrid trainer/technician intake; teaching scope not in RA-151. |
+
+| RA-078 | 1 | Altrad Alpha employer post 7454488617739141120 | unknown | unknown | 2026-12-28; April–November 2026 project window ended; [original employer post](https://www.linkedin.com/posts/atrad-alpha-recruitment_hiring-now-irata-level-3-blade-repair-activity-7454488617739141120-D_hw) | 2026-12-28; closed for the listed project; no extension or new intake evidenced | unknown | No reopening verified |
+| RA-368 | 1 | /vacancy-height-safety-systems-installer/ | 2026-12-28 | 2026-12-28 | unknown | 2026-12-28; open; [employer advert with job-specific CV form](https://selectaccess.ie/vacancy-height-safety-systems-installer/) | 2026-12-28; [digest](digests/2026-12-28.md) | Separate permanent installation role on employer’s current vacancies list. |
+| RA-369 | 1 | Alpha requisition 1375 | 2026-12-28 | 2026-12-28 | unknown | 2026-12-28; open; [recruiter advert with application contact for this role](https://jobs.alphajobs.net/job/irata-level-3-supervisor-scunthorpe-1375.aspx) | 2026-12-28; [digest](digests/2026-12-28.md) | Scunthorpe shutdown/outage supervision with industrial shutdown and first-aid requirements; distinct from RA-364 Midlands cleaning and coatings role. |
