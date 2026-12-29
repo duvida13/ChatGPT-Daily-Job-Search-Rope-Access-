@@ -1,7 +1,7 @@
 # Seen jobs
 
-Version: **2026-12-29 v1**  
-Stable IDs: **378 distinct records (RA-001–RA-378)**
+Version: **2026-12-30 v1**  
+Stable IDs: **382 distinct records (RA-001–RA-382)**
 
 Background deduplication list used by the scheduled search. This is not a daily publication.
 
@@ -280,7 +280,7 @@ Background deduplication list used by the scheduled search. This is not a daily 
 | RA-266 | Connected Wind Services Danmark | Special Project Technicians – Offshore heavy-lift rotation | Denmark | Aarhus base; international offshore sites | [source](https://dk.linkedin.com/jobs/view/special-project-technicians-offshore-heavy-lift-rotation-work-at-connected-wind-services-danmark-4458889054) | live | 2026-10-10 |
 | RA-267 | MittelDeutsche Seiltechnik GmbH | Industriekletterer / Höhenarbeiter | Germany | Möser base; assignments throughout Germany, onshore and offshore | [source](https://www.mds-md.de/jobs-industriekletterer) | live | 2026-10-10 |
 | RA-268 | Bilfinger Height Specialists | Industrieel vakman met of zonder IRATA certificaat | Netherlands | Bergschenhoek base; industrial and civil projects | [source](https://heightspecialists.com/vacatures/industrieel-vakman/) | live | 2026-10-10 |
-| RA-269 | Adecco / Vard | Crane Operator / Rigger | Norway | Ålesund; long-term 4/2 rotation | [source](https://karrieresenter.no.adecco.com/en-GB/jobs/8037290-crane-operator-rigger) | live | 2026-10-10 |
+| RA-269 | Adecco / Vard | Crane Operator / Rigger | Norway | Ålesund; long-term 4/2 rotation | [source](https://karrieresenter.no.adecco.com/en-GB/jobs/8037290-crane-operator-rigger) | closed/inactive | 2026-12-30 |
 | RA-270 | Jobcenter Baselland AG / client | Höhenarbeiter / Industriekletterer – Level 1, 2 or 3 | Switzerland | Basel; temporary full-time façade and glazing work | [source](https://jobcenterag.ch/alle-jobs?id=194&layout=viewjob) | live | 2026-10-10 |
 | RA-271 | Swire Renewable Energy | Service Electrical Technicians | Germany / Netherlands | German waters; Eemshaven mobilisation; Schleswig-Holstein listing | [source](https://jobs.swire-re.com/o/service-electrical-technicians) | live | 2026-10-11 |
 | RA-272 | Altrad UK, Ireland & Nordics | Rope Access Level 1 – Pipefitter | United Kingdom | Norwich; permanent rope-access pipefitting role | [source](https://careers.uk.altradservices.com/vacancies/2245/rope-access-level-1--pipefitter.html) | live | 2026-10-11 |
@@ -446,6 +446,10 @@ Background deduplication list used by the scheduled search. This is not a daily 
 | RA-376 | ZWEISEIL | Industriekletterer – Elektro- und Verkabelungsarbeiten | Austria | Linz; Prepare cable routes, run cables and carry out electrical work at height within the technician’s authorisation. | [source](https://www.zweiseil.at/jobs/elektro-verkabelung/) | live | 2026-12-29 |
 | RA-377 | ZWEISEIL | Industriekletterer als Trainer für PSAgA | Austria | Linz; Teach practical use of fall-protection equipment and assist with rope-access installation and maintenance. | [source](https://www.zweiseil.at/downloads/stellen/ZWEISEIL_Stellenangebot_trainer_psaga_2027.pdf) | live | 2026-12-29 |
 | RA-378 | GEARS GmbH | Handwerker / Monteur | Germany | Steinau an der Straße, Hesse; projects around Germany and neighbouring EU countries; Full-time assembly, dismantling and repair work on ropes under supervision. The employer offers rope-access training. | [source](https://www.gears-gmbh.de/jobs/) | live | 2026-12-29 |
+| RA-379 | Adéquat / undisclosed client | Cordiste contrôleur CND – Nord / Île-de-France | France | Paris / northern Île-de-France; leisure site; January 2027 on-rope ultrasonic inspections | [source](https://www.lejobadequat.com/emplois/345760-cordiste-controleur-cnd-f-h-fr) | live | 2026-12-30 |
+| RA-380 | Adéquat / undisclosed client | Cordiste contrôleur CND – Dunkerque | France | Dunkirk; January 2027 ultrasonic inspections at a metals-industry site | [source](https://www.lejobadequat.com/emplois/345986-cordiste-controleur-cnd-f-h-%EF%BF%BD-dunkerque-fr) | live | 2026-12-30 |
+| RA-381 | Acrobatica Group | Muratore / Operaio Edile – Genova | Italy | Genoa branch; rope-access building renovation | [source](https://acrobaticagroup.com/lavora-con-noi/posizionisc/muratore-operaio-edile-genova/) | live | 2026-12-30 |
+| RA-382 | Acrobatica Group | Muratore / Operaio Edile – Napoli/Portici | Italy | Portici branch, Naples metropolitan area; rope-access building renovation | [source](https://acrobaticagroup.com/lavora-con-noi/posizionisc/muratore-operaio-edile-napoli-portici/) | live | 2026-12-30 |
 
 ## Campaign and availability rules
 
@@ -600,13 +604,13 @@ This compact background table records only public campaign evidence. Historical 
 
 | RA-180 | 1 | BRAND advert 325; English advert 356 | unknown | 2026-09-26 | 2026-12-24; [employer marks advert offline](https://www.beis.com/nl/career/detail/325) | 2026-12-24; closed; [Dutch advert](https://www.beis.com/nl/career/detail/325) and [English equivalent](https://www.beis.com/nl/career/detail/356) marked offline | unknown | No reopening evidence |
 
-| RA-035 | 1 | Indeed jk 25a9063aa2529d3f | unknown | unknown | unknown | 2026-12-29; unverified; [historical advert](https://be.indeed.com/viewjob?jk=25a9063aa2529d3f) blocked; distinct January L2/L3 intake recorded separately | unknown | No reopening verified |
+| RA-035 | 1 | Indeed jk 25a9063aa2529d3f | unknown | unknown | unknown | 2026-12-30; unverified; [historical advert](https://be.indeed.com/viewjob?jk=25a9063aa2529d3f) blocked; distinct January L2/L3 intake recorded separately | unknown | No reopening verified |
 
-| RA-060 | 1 | Teamtailor job 6921840 | unknown | unknown | unknown | 2026-12-29; unverified; [exact advert](https://career.ropeaccess.se/jobs/6921840-blade-repair-technicians-2026) inaccessible | unknown | No reopening verified |
+| RA-060 | 1 | Teamtailor job 6921840 | unknown | unknown | unknown | 2026-12-30; unverified; [exact advert](https://career.ropeaccess.se/jobs/6921840-blade-repair-technicians-2026) inaccessible | unknown | No reopening verified |
 
-| RA-102 | 1 | dasteam DVJmzmJTURESWP737yyWPW; possible same-campaign advert x0iovp | unknown | unknown | unknown | 2026-12-29; unverified; [historical advert](https://team.jobs/stellen/gebaeudereiniger-in/cordiste-vitreux-%28h-f-d%29/DVJmzmJTURESWP737yyWPW) inaccessible; [current Lausanne listing](https://team.jobs/stellen/geruestmonteur-geruestbauer-polybauer/cordiste-vitreux-%28h-f-d%29/Db9C4voxxRNE4sv4nWxwxR) does not establish a distinct intake | unknown | No reopening verified |
+| RA-102 | 1 | dasteam DVJmzmJTURESWP737yyWPW; possible same-campaign advert x0iovp | unknown | unknown | unknown | 2026-12-30; unverified; [historical advert](https://team.jobs/stellen/gebaeudereiniger-in/cordiste-vitreux-%28h-f-d%29/DVJmzmJTURESWP737yyWPW) inaccessible; [current Lausanne listing](https://team.jobs/stellen/geruestmonteur-geruestbauer-polybauer/cordiste-vitreux-%28h-f-d%29/Db9C4voxxRNE4sv4nWxwxR) does not establish a distinct intake | unknown | No reopening verified |
 
-| RA-158 | 1 | Indeed jk 13d56a257f5d065b | unknown | unknown | unknown | 2026-12-29; unverified; [exact advert](https://lu.indeed.com/viewjob?jk=13d56a257f5d065b) inaccessible | unknown | No reopening verified |
+| RA-158 | 1 | Indeed jk 13d56a257f5d065b | unknown | unknown | unknown | 2026-12-30; unverified; [exact advert](https://lu.indeed.com/viewjob?jk=13d56a257f5d065b) inaccessible | unknown | No reopening verified |
 
 | RA-357 | 1 | Teamtailor 8695355; LinkedIn 4487843092; recruitment post 7525859371390746624 | 2026-12-24 | 2026-12-24 | unknown | 2026-12-24; open; [employer ATS advert](https://groupena.teamtailor.com/jobs/8695355-technicien-cordiste-h-f) and active job-specific email instructions in the recruitment post | 2026-12-24; [digest](digests/2026-12-24.md) | Separate January 2027 intake: two IRATA 2/3-only hires; distinct from immediate-start BTH welder/roofer recruitment accepting Level 1. No reopening claimed. |
 
@@ -619,9 +623,9 @@ This compact background table records only public campaign evidence. Historical 
 
 | RA-027 | 1 | Historical canonical advert | unknown | unknown | unknown | 2026-12-26; unverified; [exact advert](https://portal.oproma.de/jobs/industriekletterer-all-genders-rotorblattreparaturen-ID-5909183) did not expose a verifiable current listing | unknown | No reopening verified |
 
-| RA-055 | 1 | Historical canonical advert | unknown | unknown | unknown | 2026-12-29; unverified; [exact advert](https://jobs.swire-re.com/o/rope-access-ndt-technicians) did not expose a verifiable current listing | unknown | No reopening verified |
+| RA-055 | 1 | Historical canonical advert | unknown | unknown | unknown | 2026-12-30; unverified; [exact advert](https://jobs.swire-re.com/o/rope-access-ndt-technicians) did not expose a verifiable current listing | unknown | No reopening verified |
 
-| RA-062 | 1 | Historical canonical advert | unknown | unknown | unknown | 2026-12-29; unverified; [exact advert](https://www.team.jobs/en/job-offers/zimmermann/cordiste-irata-3-%28h-f-d%29/90473) did not expose a verifiable current listing | unknown | No reopening verified |
+| RA-062 | 1 | Historical canonical advert | unknown | unknown | unknown | 2026-12-30; unverified; [exact advert](https://www.team.jobs/en/job-offers/zimmermann/cordiste-irata-3-%28h-f-d%29/90473) did not expose a verifiable current listing | unknown | No reopening verified |
 
 | RA-146 | 1 | Historical canonical advert | unknown | unknown | unknown | 2026-12-26; unverified; [exact advert](https://uk.linkedin.com/jobs/view/multi-skilled-rope-access-technicians-at-can-group-4464340362) did not expose a verifiable current listing | unknown | No reopening verified |
 
@@ -657,3 +661,9 @@ This compact background table records only public campaign evidence. Historical 
 | RA-376 | 1 | elektro-verkabelung; employer 2027 trade advert | 2026-12-29 | 2026-12-29 | unknown | 2026-12-29; open; [employer advert](https://www.zweiseil.at/jobs/elektro-verkabelung/) and [application route](https://www.zweiseil.at/bewerbung/) | 2026-12-29; [digest](digests/2026-12-29.md) | Separate electrical and cabling vacancy in the employer’s current 2027 intake. |
 | RA-377 | 1 | trainer-psaga; employer PDF dated 2026-12-27 | 2026-12-29 | 2026-12-29 | unknown | 2026-12-29; open; [employer advert](https://www.zweiseil.at/downloads/stellen/ZWEISEIL_Stellenangebot_trainer_psaga_2027.pdf) and [application route](https://www.zweiseil.at/bewerbung/) | 2026-12-29; [digest](digests/2026-12-29.md) | Separate fall-protection trainer and field role in the employer’s current 2027 intake. |
 | RA-378 | 1 | Employer /jobs/ Handwerker/Monteur listing | 2026-12-29 | 2026-12-29 | unknown | 2026-12-29; open; [employer advert with role-specific application instructions](https://www.gears-gmbh.de/jobs/) | 2026-12-29; [digest](digests/2026-12-29.md) | Specific full-time hands-on installation vacancy advertised by the employer. |
+
+| RA-269 | 1 | Adecco Teamtailor 8037290 | unknown | unknown | 2026-12-30; recruiter explicitly marked the position inactive; [exact advert](https://karrieresenter.no.adecco.com/en-GB/jobs/8037290-crane-operator-rigger) | 2026-12-30; closed; no reopening evidenced | unknown | No reopening verified |
+| RA-379 | 1 | Adéquat 345760; France Travail 217TNDT; Paris Emploi 827375; Agefiph 22570103 | 2026-12-30 | 2026-12-30 | unknown | 2026-12-30; open; [direct advert](https://www.lejobadequat.com/emplois/345760-cordiste-controleur-cnd-f-h-fr) and [job-specific application form](https://www.lejobadequat.com/emplois/345760-cordiste-controleur-cnd-f-h-fr?candidature=true) | 2026-12-30; [digest](digests/2026-12-30.md) | Distinct January leisure-site inspection assignment. |
+| RA-380 | 1 | Adéquat 345986 / 058-345986 | 2026-12-30 | 2026-12-30 | unknown | 2026-12-30; open; [direct advert](https://www.lejobadequat.com/emplois/345986-cordiste-controleur-cnd-f-h-%EF%BF%BD-dunkerque-fr) and [job-specific application form](https://www.lejobadequat.com/emplois/345986-cordiste-controleur-cnd-f-h-%EF%BF%BD-dunkerque-fr?candidature=true) | 2026-12-30; [digest](digests/2026-12-30.md) | Different site and client industry from the Paris leisure assignment, with a separate requisition. |
+| RA-381 | 1 | Employer career slug muratore-operaio-edile-genova | 2026-12-30 | 2026-12-30 | unknown | 2026-12-30; open; [direct advert with embedded job-specific application form](https://acrobaticagroup.com/lavora-con-noi/posizionisc/muratore-operaio-edile-genova/) | 2026-12-30; [digest](digests/2026-12-30.md) | Genoa branch vacancy with its own application form. |
+| RA-382 | 1 | Employer career slug muratore-operaio-edile-napoli-portici | 2026-12-30 | 2026-12-30 | unknown | 2026-12-30; open; [direct advert with embedded job-specific application form](https://acrobaticagroup.com/lavora-con-noi/posizionisc/muratore-operaio-edile-napoli-portici/) | 2026-12-30; [digest](digests/2026-12-30.md) | Portici branch vacancy with its own application form, separate from Genoa. |
