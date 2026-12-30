@@ -1,7 +1,7 @@
 # Seen jobs
 
-Version: **2026-12-30 v1**  
-Stable IDs: **382 distinct records (RA-001–RA-382)**
+Version: **2026-12-31 v1**  
+Stable IDs: **384 distinct records (RA-001–RA-384)**
 
 Background deduplication list used by the scheduled search. This is not a daily publication.
 
@@ -450,6 +450,8 @@ Background deduplication list used by the scheduled search. This is not a daily 
 | RA-380 | Adéquat / undisclosed client | Cordiste contrôleur CND – Dunkerque | France | Dunkirk; January 2027 ultrasonic inspections at a metals-industry site | [source](https://www.lejobadequat.com/emplois/345986-cordiste-controleur-cnd-f-h-%EF%BF%BD-dunkerque-fr) | live | 2026-12-30 |
 | RA-381 | Acrobatica Group | Muratore / Operaio Edile – Genova | Italy | Genoa branch; rope-access building renovation | [source](https://acrobaticagroup.com/lavora-con-noi/posizionisc/muratore-operaio-edile-genova/) | live | 2026-12-30 |
 | RA-382 | Acrobatica Group | Muratore / Operaio Edile – Napoli/Portici | Italy | Portici branch, Naples metropolitan area; rope-access building renovation | [source](https://acrobaticagroup.com/lavora-con-noi/posizionisc/muratore-operaio-edile-napoli-portici/) | live | 2026-12-30 |
+| RA-383 | Elmafe – Estruturas e Antenas | Técnico de Trabalhos em Altura | Portugal | Arruda dos Vinhos base; nationwide installation and maintenance of telecom towers, meteorological masts and metal structures | [source](https://elmafe.pt/recrutamento/) | live | 2026-12-31 |
+| RA-384 | Altur / Proyectos Sostenibles cooperative | Técnico especialista en trabajos verticales | Spain | San Vicente del Raspeig; Alicante and the Valencian Community; rope-access work and lifeline systems | [source](https://www.altur.coop/oferta-empleo-trabajos-verticales-alicante/) | live | 2026-12-31 |
 
 ## Campaign and availability rules
 
@@ -474,7 +476,7 @@ This compact background table records only public campaign evidence. Historical 
 | RA-021 | 1 | ATS 24279; Indeed d7bcfa479b2d6fd9 | unknown | 2026-10-05 | 2026-12-07; Indeed states the job has expired and the employer ATS route no longer resolves to the job-specific advert; [evidence](https://ie.indeed.com/viewjob?jk=d7bcfa479b2d6fd9) | 2026-12-07; closed; expired advert and dead job-specific application route | unknown; previously seen | No reopening evidence |
 | RA-275 | 1 | Indeed jk=cd61f1a6cc64dbad; Indeed ApplyableJobId 76b0cda8-bf44-4c2a-a575-3cadd79e2323 | 2026-10-14 | 2026-10-14 | unknown | 2026-10-14; open; [advert](https://it.indeed.com/viewjob?jk=cd61f1a6cc64dbad) and working job-specific Indeed application route | 2026-10-14; [digest](digests/2026-10-14.md) | Distinct employer and Rome building-renovation campaign; no reopening claimed |
 | RA-276 | 1 | especialista-trabajos-verticales-obra-civil-irata-3 | 2026-09-14 | 2026-10-15 | unknown | 2026-10-15; open; [advert](https://www.anetva.org/oferta-de-empleo/especialista-trabajos-verticales-obra-civil-irata-3/) with current role-specific application instructions | 2026-10-15; [digest](digests/2026-10-15.md) | Distinct Dominion chimney/civil-construction project in Portugal; no reopening claimed |
-| RA-277 | 1 | peon-especialista-en-trabajos-verticales-2 | 2026-10-08 | 2026-10-15 | unknown | 2026-12-24; unverified; [exact advert](https://www.anetva.org/oferta-de-empleo/peon-especialista-en-trabajos-verticales-2/) inaccessible; not confirmed closed | 2026-10-15; [digest](digests/2026-10-15.md) | Distinct specialist-labourer campaign from RA-004 first-officer role; no reopening claimed |
+| RA-277 | 1 | peon-especialista-en-trabajos-verticales-2 | 2026-10-08 | 2026-10-15 | unknown | 2026-12-31; unverified; [exact advert](https://www.anetva.org/oferta-de-empleo/peon-especialista-en-trabajos-verticales-2/) inaccessible; not confirmed closed | 2026-10-15; [digest](digests/2026-10-15.md) | Distinct specialist-labourer campaign from RA-004 first-officer role; no reopening claimed |
 | RA-278 | 1 | instalador-de-lineas-de-vida-4 | 2026-10-01 | 2026-10-15 | unknown | 2026-10-15; open; [advert](https://www.anetva.org/oferta-de-empleo/instalador-de-lineas-de-vida-4/) with current role-specific application instructions | 2026-10-15; [digest](digests/2026-10-15.md) | Distinct Garsan-Sianor Madrid fall-arrest-system campaign; no reopening claimed |
 
 | RA-279 | 1 | rope-access-supervisor; employer application form on advert | 2026-10-18 | 2026-10-18 | unknown | 2026-10-18; open; [advert and application form](https://fenderbv.com/vacancies/rope-access-supervisor/) | 2026-10-18; [digest](digests/2026-10-18.md) | Distinct supervisor campaign from RA-024 rope-access technician; no reopening claimed |
@@ -604,13 +606,13 @@ This compact background table records only public campaign evidence. Historical 
 
 | RA-180 | 1 | BRAND advert 325; English advert 356 | unknown | 2026-09-26 | 2026-12-24; [employer marks advert offline](https://www.beis.com/nl/career/detail/325) | 2026-12-24; closed; [Dutch advert](https://www.beis.com/nl/career/detail/325) and [English equivalent](https://www.beis.com/nl/career/detail/356) marked offline | unknown | No reopening evidence |
 
-| RA-035 | 1 | Indeed jk 25a9063aa2529d3f | unknown | unknown | unknown | 2026-12-30; unverified; [historical advert](https://be.indeed.com/viewjob?jk=25a9063aa2529d3f) blocked; distinct January L2/L3 intake recorded separately | unknown | No reopening verified |
+| RA-035 | 1 | Indeed jk 25a9063aa2529d3f | unknown | unknown | unknown | 2026-12-31; unverified; [historical advert](https://be.indeed.com/viewjob?jk=25a9063aa2529d3f) blocked; distinct January L2/L3 intake recorded separately | unknown | No reopening verified |
 
-| RA-060 | 1 | Teamtailor job 6921840 | unknown | unknown | unknown | 2026-12-30; unverified; [exact advert](https://career.ropeaccess.se/jobs/6921840-blade-repair-technicians-2026) inaccessible | unknown | No reopening verified |
+| RA-060 | 1 | Teamtailor job 6921840 | unknown | unknown | unknown | 2026-12-31; unverified; [exact advert](https://career.ropeaccess.se/jobs/6921840-blade-repair-technicians-2026) inaccessible | unknown | No reopening verified |
 
-| RA-102 | 1 | dasteam DVJmzmJTURESWP737yyWPW; possible same-campaign advert x0iovp | unknown | unknown | unknown | 2026-12-30; unverified; [historical advert](https://team.jobs/stellen/gebaeudereiniger-in/cordiste-vitreux-%28h-f-d%29/DVJmzmJTURESWP737yyWPW) inaccessible; [current Lausanne listing](https://team.jobs/stellen/geruestmonteur-geruestbauer-polybauer/cordiste-vitreux-%28h-f-d%29/Db9C4voxxRNE4sv4nWxwxR) does not establish a distinct intake | unknown | No reopening verified |
+| RA-102 | 1 | dasteam DVJmzmJTURESWP737yyWPW; possible same-campaign advert x0iovp | unknown | unknown | unknown | 2026-12-31; unverified; [historical advert](https://team.jobs/stellen/gebaeudereiniger-in/cordiste-vitreux-%28h-f-d%29/DVJmzmJTURESWP737yyWPW) inaccessible; [current Lausanne listing](https://team.jobs/stellen/geruestmonteur-geruestbauer-polybauer/cordiste-vitreux-%28h-f-d%29/Db9C4voxxRNE4sv4nWxwxR) does not establish a distinct intake | unknown | No reopening verified |
 
-| RA-158 | 1 | Indeed jk 13d56a257f5d065b | unknown | unknown | unknown | 2026-12-30; unverified; [exact advert](https://lu.indeed.com/viewjob?jk=13d56a257f5d065b) inaccessible | unknown | No reopening verified |
+| RA-158 | 1 | Indeed jk 13d56a257f5d065b | unknown | unknown | unknown | 2026-12-31; unverified; [exact advert](https://lu.indeed.com/viewjob?jk=13d56a257f5d065b) inaccessible | unknown | No reopening verified |
 
 | RA-357 | 1 | Teamtailor 8695355; LinkedIn 4487843092; recruitment post 7525859371390746624 | 2026-12-24 | 2026-12-24 | unknown | 2026-12-24; open; [employer ATS advert](https://groupena.teamtailor.com/jobs/8695355-technicien-cordiste-h-f) and active job-specific email instructions in the recruitment post | 2026-12-24; [digest](digests/2026-12-24.md) | Separate January 2027 intake: two IRATA 2/3-only hires; distinct from immediate-start BTH welder/roofer recruitment accepting Level 1. No reopening claimed. |
 
@@ -623,9 +625,9 @@ This compact background table records only public campaign evidence. Historical 
 
 | RA-027 | 1 | Historical canonical advert | unknown | unknown | unknown | 2026-12-26; unverified; [exact advert](https://portal.oproma.de/jobs/industriekletterer-all-genders-rotorblattreparaturen-ID-5909183) did not expose a verifiable current listing | unknown | No reopening verified |
 
-| RA-055 | 1 | Historical canonical advert | unknown | unknown | unknown | 2026-12-30; unverified; [exact advert](https://jobs.swire-re.com/o/rope-access-ndt-technicians) did not expose a verifiable current listing | unknown | No reopening verified |
+| RA-055 | 1 | Historical canonical advert | unknown | unknown | unknown | 2026-12-31; unverified; [exact advert](https://jobs.swire-re.com/o/rope-access-ndt-technicians) did not expose a verifiable current listing | unknown | No reopening verified |
 
-| RA-062 | 1 | Historical canonical advert | unknown | unknown | unknown | 2026-12-30; unverified; [exact advert](https://www.team.jobs/en/job-offers/zimmermann/cordiste-irata-3-%28h-f-d%29/90473) did not expose a verifiable current listing | unknown | No reopening verified |
+| RA-062 | 1 | Historical canonical advert | unknown | unknown | unknown | 2026-12-31; unverified; [exact advert](https://www.team.jobs/en/job-offers/zimmermann/cordiste-irata-3-%28h-f-d%29/90473) did not expose a verifiable current listing | unknown | No reopening verified |
 
 | RA-146 | 1 | Historical canonical advert | unknown | unknown | unknown | 2026-12-26; unverified; [exact advert](https://uk.linkedin.com/jobs/view/multi-skilled-rope-access-technicians-at-can-group-4464340362) did not expose a verifiable current listing | unknown | No reopening verified |
 
@@ -667,3 +669,6 @@ This compact background table records only public campaign evidence. Historical 
 | RA-380 | 1 | Adéquat 345986 / 058-345986 | 2026-12-30 | 2026-12-30 | unknown | 2026-12-30; open; [direct advert](https://www.lejobadequat.com/emplois/345986-cordiste-controleur-cnd-f-h-%EF%BF%BD-dunkerque-fr) and [job-specific application form](https://www.lejobadequat.com/emplois/345986-cordiste-controleur-cnd-f-h-%EF%BF%BD-dunkerque-fr?candidature=true) | 2026-12-30; [digest](digests/2026-12-30.md) | Different site and client industry from the Paris leisure assignment, with a separate requisition. |
 | RA-381 | 1 | Employer career slug muratore-operaio-edile-genova | 2026-12-30 | 2026-12-30 | unknown | 2026-12-30; open; [direct advert with embedded job-specific application form](https://acrobaticagroup.com/lavora-con-noi/posizionisc/muratore-operaio-edile-genova/) | 2026-12-30; [digest](digests/2026-12-30.md) | Genoa branch vacancy with its own application form. |
 | RA-382 | 1 | Employer career slug muratore-operaio-edile-napoli-portici | 2026-12-30 | 2026-12-30 | unknown | 2026-12-30; open; [direct advert with embedded job-specific application form](https://acrobaticagroup.com/lavora-con-noi/posizionisc/muratore-operaio-edile-napoli-portici/) | 2026-12-30; [digest](digests/2026-12-30.md) | Portici branch vacancy with its own application form, separate from Genoa. |
+
+| RA-383 | 1 | Elmafe recruitment page; Radar Emprego 122253; repeated employer cards are one vacancy | 2026-12-31 | 2026-12-31 | unknown | 2026-12-31; open; [employer advert with application form](https://elmafe.pt/recrutamento/); [observed mirror confirms base](https://radaremprego.pt/job/122253) | 2026-12-31; [digest](digests/2026-12-31.md) | Distinct Arruda dos Vinhos employer campaign for tower and mast work. |
+| RA-384 | 1 | Altur /oferta-empleo-trabajos-verticales-alicante/ | 2026-12-31 | 2026-12-31 | unknown | 2026-12-31; open; [employer advert with job-specific CV form and instructions](https://www.altur.coop/oferta-empleo-trabajos-verticales-alicante/) | 2026-12-31; [digest](digests/2026-12-31.md) | Distinct Alicante cooperative recruitment with a trial contract and potential membership. |
