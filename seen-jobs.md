@@ -1,7 +1,7 @@
 # Seen jobs
 
-Version: **2026-12-31 v1**  
-Stable IDs: **384 distinct records (RA-001–RA-384)**
+Version: **2027-01-01 v1**  
+Stable IDs: **385 distinct records (RA-001–RA-385)**
 
 Background deduplication list used by the scheduled search. This is not a daily publication.
 
@@ -203,7 +203,7 @@ Background deduplication list used by the scheduled search. This is not a daily 
 | RA-191 | B-MOREHR/client | Touwtechnieker / ramenwasser | Belgium | Aartselaar; Antwerp petrochemical and port sites | [source](https://www.vdab.be/vindeenjob/vacatures/74347451/touwtechnieker-ramenwasser-i-aartselaar) | live | 2026-09-27 |
 | RA-192 | WORKPLACE/client | Cordiste - Luxembourg H/F | Luxembourg | Luxembourg; façades, industrial structures and varied sites | [source](https://www.hellowork.com/fr-fr/emplois/83564026.html) | live | 2026-09-27 |
 | RA-193 | IMPULSE INTERIM/client | Échafaudeur H/F | Luxembourg | Luxembourg worksites | [source](https://en.moovijob.com/job-offers/impulse-interim/echafaudeur-hf-d26c6) | live | 2026-10-05 |
-| RA-194 | Hytech Access & Inspection AS | Tilkomsttekniker med elektriker fagbrev | Norway | Sola channel; onshore rope-access and offshore projects | [source](https://arbeidsplassen.nav.no/stillinger/stilling/e3667175-5880-4d15-86b3-d850ab056b32) | live | 2026-10-08 |
+| RA-194 | Hytech Access & Inspection AS | Tilkomsttekniker med elektriker fagbrev | Norway | Sola channel; onshore rope-access and offshore projects | [source](https://arbeidsplassen.nav.no/stillinger/stilling/e3667175-5880-4d15-86b3-d850ab056b32) | closed | 2027-01-01 |
 | RA-195 | Ulstein Verft | Operatørar Rigg & Service | Norway | Ulsteinvik | [source](https://www.finn.no/job/ad/474458654) | live | 2026-09-28 |
 | RA-196 | J.V. Price Ltd (The Price Group) | Rope Access Technician | UK | West Midlands Region | [source](https://uk.indeed.com/q-rope-access-technician-l-birmingham-jobs.html) | live | 2026-09-28 |
 | RA-197 | Southbank Rope Access Ltd | Rope Access IRATA | UK | Greater London | [source](https://uk.indeed.com/q-irata-rope-access-jobs.html) | live | 2026-09-28 |
@@ -247,7 +247,7 @@ Background deduplication list used by the scheduled search. This is not a daily 
 | RA-235 | Dystrybucja 88 / ELANTE | High-Rise Window Cleaner | Poland | Wrocław or Warsaw | [source](https://elante.eu/job/high-rise-window-cleaner) | live | 2026-10-02 |
 | RA-236 | AlpAccess SRL | Alpinist utilitar | Romania | Constanța; travelling projects | [source](https://www.olx.ro/oferta/loc-de-munca/sc-alpaccess-srl-angajeaza-alpinist-utilitar-IDkW0Xt.html) | live | 2026-10-02 |
 | RA-237 | Blade Power | Rope Access Technician – Blade Inspection and Repairs | Romania / EU | Romania with European travel | [source](https://rejobs.org/en/renewable-energy-jobs/159690-rope-access-technician-blade-inspection-and-repairs-blade-power-renewable-energy-services-srl-niederlassung-deutschland) | live | 2026-10-02 |
-| RA-238 | RIGZEN GROUP SRL | Alpinist utilitar | Romania | Săcele, Brașov; projects across Romania | [source](https://mediere.anofm.ro/app/module/mediere/job/3363395) | live | 2026-10-09 |
+| RA-238 | RIGZEN GROUP SRL | Alpinist utilitar | Romania | Săcele, Brașov; projects across Romania | [source](https://mediere.anofm.ro/app/module/mediere/job/3363395) | expired | 2027-01-01 |
 | RA-239 | Energy Rigging | Riggers | Netherlands | Rotterdam; 12-month industrial construction and expansion project | [source](https://energyrigging.com/jobs/rotterdam-riggers) | live | 2026-10-03 |
 | RA-240 | JobTeam Aalborg / client | Stillads rigger | Denmark | Aalborg; construction and industrial projects | [source](https://ijob.dk/job/bygge-anlaeg/stillads-rigger-jobteam-aalborg-c4f6ca68b5) | live | 2026-10-03 |
 | RA-241 | SA Safety | IRATA Rope Access Technicians – Levels 1, 2 and 3 | United Kingdom | Plymouth, Devon and South West projects | [source](https://sasafety.co.uk/rope-access-jobs-in-devon/) | live | 2026-10-03 |
@@ -275,7 +275,7 @@ Background deduplication list used by the scheduled search. This is not a daily 
 | RA-261 | Verticstep | Técnicos de acesso em rapel | Portugal | Lisbon and surrounding project sites | [source](https://www.net-empregos.com/16087185/tecnicos-de-acesso-em-rapel/) | live | 2026-10-08 |
 | RA-262 | OBRALTURA | Alpinista Industrial / Trabalhos em Altura | Portugal | Greater Lisbon; façade maintenance by rope positioning | [source](https://www.olx.pt/anuncio/emprego/alpinista-industrial-trabalhos-em-altura-m-f-obraltura-IDJBKOT.html) | live | 2026-10-08 |
 | RA-263 | COMPASS CORE SOLUTIONS | Technik Turbin Wiatrowych | Poland / Europe | Szczecin base; mobile wind-farm projects across Europe | [source](https://www.pracuj.pl/praca/technik-turbin-wiatrowych-szczecin,oferta,1005136499) | live | 2026-10-09 |
-| RA-264 | OMEGA Wind | Technik Instalacji Turbin Wiatrowych | Poland / Europe | Germany listing; installation projects across Europe | [source](https://www.pracuj.pl/praca/technik-instalacji-turbin-wiatrowych-k-m-niemcy,oferta,12262330) | live | 2026-10-09 |
+| RA-264 | OMEGA Wind | Technik Instalacji Turbin Wiatrowych | Poland / Europe | Germany listing; installation projects across Europe | [source](https://www.pracuj.pl/praca/technik-instalacji-turbin-wiatrowych-k-m-niemcy,oferta,12262330) | expired | 2027-01-01 |
 | RA-265 | Total Wind PL | Technik Turbin Wiatrowych NORDEX | Poland | Konikowo channel; planned Wałcz installation project from late 2026 | [source](https://www.pracuj.pl/praca/technik-turbin-wiatrowych-nordex-k-m-konikowo-pow-koszalinski,oferta,1005110008) | live | 2026-10-09 |
 | RA-266 | Connected Wind Services Danmark | Special Project Technicians – Offshore heavy-lift rotation | Denmark | Aarhus base; international offshore sites | [source](https://dk.linkedin.com/jobs/view/special-project-technicians-offshore-heavy-lift-rotation-work-at-connected-wind-services-danmark-4458889054) | live | 2026-10-10 |
 | RA-267 | MittelDeutsche Seiltechnik GmbH | Industriekletterer / Höhenarbeiter | Germany | Möser base; assignments throughout Germany, onshore and offshore | [source](https://www.mds-md.de/jobs-industriekletterer) | live | 2026-10-10 |
@@ -452,6 +452,7 @@ Background deduplication list used by the scheduled search. This is not a daily 
 | RA-382 | Acrobatica Group | Muratore / Operaio Edile – Napoli/Portici | Italy | Portici branch, Naples metropolitan area; rope-access building renovation | [source](https://acrobaticagroup.com/lavora-con-noi/posizionisc/muratore-operaio-edile-napoli-portici/) | live | 2026-12-30 |
 | RA-383 | Elmafe – Estruturas e Antenas | Técnico de Trabalhos em Altura | Portugal | Arruda dos Vinhos base; nationwide installation and maintenance of telecom towers, meteorological masts and metal structures | [source](https://elmafe.pt/recrutamento/) | live | 2026-12-31 |
 | RA-384 | Altur / Proyectos Sostenibles cooperative | Técnico especialista en trabajos verticales | Spain | San Vicente del Raspeig; Alicante and the Valencian Community; rope-access work and lifeline systems | [source](https://www.altur.coop/oferta-empleo-trabajos-verticales-alicante/) | live | 2026-12-31 |
+| RA-385 | Util Alpin Solution SRL | Alpinist utilitar | Romania | Cluj-Napoca team base; rope-access work on façades, roofs, structures and trees | [source](https://utilalpin.solutions/cariere/) | live | 2027-01-01 |
 
 ## Campaign and availability rules
 
@@ -606,13 +607,13 @@ This compact background table records only public campaign evidence. Historical 
 
 | RA-180 | 1 | BRAND advert 325; English advert 356 | unknown | 2026-09-26 | 2026-12-24; [employer marks advert offline](https://www.beis.com/nl/career/detail/325) | 2026-12-24; closed; [Dutch advert](https://www.beis.com/nl/career/detail/325) and [English equivalent](https://www.beis.com/nl/career/detail/356) marked offline | unknown | No reopening evidence |
 
-| RA-035 | 1 | Indeed jk 25a9063aa2529d3f | unknown | unknown | unknown | 2026-12-31; unverified; [historical advert](https://be.indeed.com/viewjob?jk=25a9063aa2529d3f) blocked; distinct January L2/L3 intake recorded separately | unknown | No reopening verified |
+| RA-035 | 1 | Indeed jk 25a9063aa2529d3f | unknown | unknown | unknown | 2027-01-01; unverified; [historical advert](https://be.indeed.com/viewjob?jk=25a9063aa2529d3f) blocked; distinct January L2/L3 intake recorded separately | unknown | No reopening verified |
 
-| RA-060 | 1 | Teamtailor job 6921840 | unknown | unknown | unknown | 2026-12-31; unverified; [exact advert](https://career.ropeaccess.se/jobs/6921840-blade-repair-technicians-2026) inaccessible | unknown | No reopening verified |
+| RA-060 | 1 | Teamtailor job 6921840 | unknown | unknown | unknown | 2027-01-01; unverified; [exact advert](https://career.ropeaccess.se/jobs/6921840-blade-repair-technicians-2026) inaccessible | unknown | No reopening verified |
 
-| RA-102 | 1 | dasteam DVJmzmJTURESWP737yyWPW; possible same-campaign advert x0iovp | unknown | unknown | unknown | 2026-12-31; unverified; [historical advert](https://team.jobs/stellen/gebaeudereiniger-in/cordiste-vitreux-%28h-f-d%29/DVJmzmJTURESWP737yyWPW) inaccessible; [current Lausanne listing](https://team.jobs/stellen/geruestmonteur-geruestbauer-polybauer/cordiste-vitreux-%28h-f-d%29/Db9C4voxxRNE4sv4nWxwxR) does not establish a distinct intake | unknown | No reopening verified |
+| RA-102 | 1 | dasteam DVJmzmJTURESWP737yyWPW; possible same-campaign advert x0iovp | unknown | unknown | unknown | 2027-01-01; unverified; [historical advert](https://team.jobs/stellen/gebaeudereiniger-in/cordiste-vitreux-%28h-f-d%29/DVJmzmJTURESWP737yyWPW) inaccessible; [current Lausanne listing](https://team.jobs/stellen/geruestmonteur-geruestbauer-polybauer/cordiste-vitreux-%28h-f-d%29/Db9C4voxxRNE4sv4nWxwxR) does not establish a distinct intake | unknown | No reopening verified |
 
-| RA-158 | 1 | Indeed jk 13d56a257f5d065b | unknown | unknown | unknown | 2026-12-31; unverified; [exact advert](https://lu.indeed.com/viewjob?jk=13d56a257f5d065b) inaccessible | unknown | No reopening verified |
+| RA-158 | 1 | Indeed jk 13d56a257f5d065b | unknown | unknown | unknown | 2027-01-01; unverified; [exact advert](https://lu.indeed.com/viewjob?jk=13d56a257f5d065b) inaccessible | unknown | No reopening verified |
 
 | RA-357 | 1 | Teamtailor 8695355; LinkedIn 4487843092; recruitment post 7525859371390746624 | 2026-12-24 | 2026-12-24 | unknown | 2026-12-24; open; [employer ATS advert](https://groupena.teamtailor.com/jobs/8695355-technicien-cordiste-h-f) and active job-specific email instructions in the recruitment post | 2026-12-24; [digest](digests/2026-12-24.md) | Separate January 2027 intake: two IRATA 2/3-only hires; distinct from immediate-start BTH welder/roofer recruitment accepting Level 1. No reopening claimed. |
 
@@ -625,9 +626,9 @@ This compact background table records only public campaign evidence. Historical 
 
 | RA-027 | 1 | Historical canonical advert | unknown | unknown | unknown | 2026-12-26; unverified; [exact advert](https://portal.oproma.de/jobs/industriekletterer-all-genders-rotorblattreparaturen-ID-5909183) did not expose a verifiable current listing | unknown | No reopening verified |
 
-| RA-055 | 1 | Historical canonical advert | unknown | unknown | unknown | 2026-12-31; unverified; [exact advert](https://jobs.swire-re.com/o/rope-access-ndt-technicians) did not expose a verifiable current listing | unknown | No reopening verified |
+| RA-055 | 1 | Historical canonical advert | unknown | unknown | unknown | 2027-01-01; unverified; [exact advert](https://jobs.swire-re.com/o/rope-access-ndt-technicians) did not expose a verifiable current listing | unknown | No reopening verified |
 
-| RA-062 | 1 | Historical canonical advert | unknown | unknown | unknown | 2026-12-31; unverified; [exact advert](https://www.team.jobs/en/job-offers/zimmermann/cordiste-irata-3-%28h-f-d%29/90473) did not expose a verifiable current listing | unknown | No reopening verified |
+| RA-062 | 1 | Historical canonical advert | unknown | unknown | unknown | 2027-01-01; unverified; [exact advert](https://www.team.jobs/en/job-offers/zimmermann/cordiste-irata-3-%28h-f-d%29/90473) did not expose a verifiable current listing | unknown | No reopening verified |
 
 | RA-146 | 1 | Historical canonical advert | unknown | unknown | unknown | 2026-12-26; unverified; [exact advert](https://uk.linkedin.com/jobs/view/multi-skilled-rope-access-technicians-at-can-group-4464340362) did not expose a verifiable current listing | unknown | No reopening verified |
 
@@ -672,3 +673,7 @@ This compact background table records only public campaign evidence. Historical 
 
 | RA-383 | 1 | Elmafe recruitment page; Radar Emprego 122253; repeated employer cards are one vacancy | 2026-12-31 | 2026-12-31 | unknown | 2026-12-31; open; [employer advert with application form](https://elmafe.pt/recrutamento/); [observed mirror confirms base](https://radaremprego.pt/job/122253) | 2026-12-31; [digest](digests/2026-12-31.md) | Distinct Arruda dos Vinhos employer campaign for tower and mast work. |
 | RA-384 | 1 | Altur /oferta-empleo-trabajos-verticales-alicante/ | 2026-12-31 | 2026-12-31 | unknown | 2026-12-31; open; [employer advert with job-specific CV form and instructions](https://www.altur.coop/oferta-empleo-trabajos-verticales-alicante/) | 2026-12-31; [digest](digests/2026-12-31.md) | Distinct Alicante cooperative recruitment with a trial contract and potential membership. |
+| RA-194 | 1 | NAV e3667175-5880-4d15-86b3-d850ab056b32 | unknown | unknown | 2027-01-01; NAV marks the exact advert inactive; [exact advert](https://arbeidsplassen.nav.no/stillinger/stilling/e3667175-5880-4d15-86b3-d850ab056b32) | 2027-01-01; closed; [exact advert](https://arbeidsplassen.nav.no/stillinger/stilling/e3667175-5880-4d15-86b3-d850ab056b32) | unknown | No reopening verified |
+| RA-238 | 1 | ANOFM 3363395 | unknown | unknown | 2027-01-01; ANOFM deadline of 2026-12-31 passed; [exact advert](https://mediere.anofm.ro/app/module/mediere/job/3363395) | 2027-01-01; expired; [exact advert](https://mediere.anofm.ro/app/module/mediere/job/3363395) | unknown | No reopening verified |
+| RA-264 | 1 | Pracuj 12262330 | unknown | unknown | 2027-01-01; Pracuj marks the exact installation advert expired; [exact advert](https://www.pracuj.pl/praca/technik-instalacji-turbin-wiatrowych-k-m-niemcy,oferta,12262330) | 2027-01-01; expired; [exact advert](https://www.pracuj.pl/praca/technik-instalacji-turbin-wiatrowych-k-m-niemcy,oferta,12262330) | unknown | No reopening verified |
+| RA-385 | 1 | Employer careers page /cariere/; Alpinist utilitar | 2027-01-01 | 2027-01-01 | unknown | 2027-01-01; open; [employer lists the role and provides role-specific application instructions](https://utilalpin.solutions/cariere/) | 2027-01-01; [digest](digests/2027-01-01.md) | Distinct Cluj-Napoca employer recruitment for rope-access works; no reopening claimed |
