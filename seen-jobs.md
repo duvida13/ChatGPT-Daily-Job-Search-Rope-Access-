@@ -1,7 +1,7 @@
 # Seen jobs
 
-Version: **2027-01-01 v1**  
-Stable IDs: **385 distinct records (RA-001–RA-385)**
+Version: **2027-01-02 v1**  
+Stable IDs: **390 distinct records (RA-001–RA-390)**
 
 Background deduplication list used by the scheduled search. This is not a daily publication.
 
@@ -453,6 +453,11 @@ Background deduplication list used by the scheduled search. This is not a daily 
 | RA-383 | Elmafe – Estruturas e Antenas | Técnico de Trabalhos em Altura | Portugal | Arruda dos Vinhos base; nationwide installation and maintenance of telecom towers, meteorological masts and metal structures | [source](https://elmafe.pt/recrutamento/) | live | 2026-12-31 |
 | RA-384 | Altur / Proyectos Sostenibles cooperative | Técnico especialista en trabajos verticales | Spain | San Vicente del Raspeig; Alicante and the Valencian Community; rope-access work and lifeline systems | [source](https://www.altur.coop/oferta-empleo-trabajos-verticales-alicante/) | live | 2026-12-31 |
 | RA-385 | Util Alpin Solution SRL | Alpinist utilitar | Romania | Cluj-Napoca team base; rope-access work on façades, roofs, structures and trees | [source](https://utilalpin.solutions/cariere/) | live | 2027-01-01 |
+| RA-386 | SIA RentalMax | Rope Access Technicians – Wind Turbine Blade Repair | Germany | Germany; March 2027 wind turbine blade-repair campaign | [source](https://cvhold.com/en/jobs/locations/de/unspecified/hiring-rope-access-technicians-for-wind-turbine-blade-repair-1377d87a-3125-412f-9f0a-7ffed632f9fb) | live | 2027-01-02 |
+| RA-387 | Red Sky Resourcing | Rope Access Welders / Platers | Ireland | Mullingar, County Westmeath; welding and plating from 2027-01-11 | [source](https://uk.linkedin.com/company/red-sky-resourcing#:~:text=We%27re%20recruiting%20rope%20access%20welders) | live | 2027-01-02 |
+| RA-388 | CGS Nordic AB | Rope Access Technician with Project Responsibility | Sweden | Hisings Backa, Gothenburg; lead installation and fall-protection work | [source](https://www.jobbvakanser.se/annons/31803450-vi-soker-en-erfaren-reptekniker-med-projektansvar-sprat-level-2-3/) | live | 2027-01-02 |
+| RA-389 | Geo-Structural Ltd | Wind Turbine Blade Repair Technicians | United Kingdom | UK onshore/offshore wind farms; secured 2027 blade-season contracts | [source](https://geo-structural.co.uk/jobs/blade-repair-technicians/) | live | 2027-01-02 |
+| RA-390 | OEG | Blade Repair Level 3 Rope Access Technician | United Kingdom | UK onshore/offshore projects, also recruiting for other regions; from February 2027 | [source](https://contractorjobs.oeg.group/job/blade-repair-level-3-rope-access-technician-uk-eu-apac-638.aspx) | live | 2027-01-02 |
 
 ## Campaign and availability rules
 
@@ -589,7 +594,7 @@ This compact background table records only public campaign evidence. Historical 
 | RA-347 | 1 | CAN Group reference 6B1602; employer path /rope-access-ndt-technicians-2; LinkedIn 4495817668; Rigg-Access 10714 | 2026-12-07 | 2026-12-25 | unknown | 2026-12-25; open; employer still gives job-specific application instructions for the January project; [advert](https://www.cangroup.net/rope-access-ndt-technicians-2/) | 2026-12-18; [digest](digests/2026-12-18.md) | Distinct Black Sea pulsed-eddy-current rope-access NDT project mobilising 2027-01-15 for three weeks; no reopening claimed |
 
 | RA-348 | 1 | BA reference 10001-1000562736-S; OproMa 14281189; employer site move-duesseldorf.de | 2026-12-19 | 2026-12-19 | unknown | 2026-12-19; open; [current public-employment-service advert with explicit employer application instructions](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1000562736-S) | 2026-12-19; [digest](digests/2026-12-19.md) | Distinct permanent Düsseldorf industrial-climber recruitment; no reopening claimed |
-| RA-349 | 1 | Indeed jk 1a512a5adf3f0999; LinkedIn 4481555696 | 2026-12-19 | 2026-12-19 | unknown | 2026-12-19; open; [current employer-authored advert with active job-specific application instructions](https://uk.indeed.com/viewjob?jk=1a512a5adf3f0999) | 2026-12-19; [digest](digests/2026-12-19.md) | Distinct Argyll project-based forestry and vegetation-management rope-access recruitment; no reopening claimed |
+| RA-349 | 1 | Indeed jk 1a512a5adf3f0999; LinkedIn 4481555696 | 2026-12-19 | 2026-12-19 | unknown | 2027-01-02; [Indeed advert](https://uk.indeed.com/viewjob?jk=1a512a5adf3f0999) explicitly expired; campaign availability unresolved because the [older LinkedIn copy](https://uk.linkedin.com/jobs/view/rope-access-technician-at-argyll-groundcare-maintenance-4481555696) does not establish continued recruitment | 2026-12-19; [digest](digests/2026-12-19.md) | Distinct Argyll project-based forestry and vegetation-management rope-access recruitment; no reopening claimed |
 
 | RA-350 | 1 | Bellini M1133856; Jobs & More 11520557 / 1717-11520557 | 2026-12-20 | 2026-12-20 | unknown | 2026-12-20; open; [authorized recruiter advert](https://www.bellini.ch/industriekletterer-m-w/m1133856) with explicit role-specific application instructions and working [online application form](https://www.bellini.ch/jobs-finden/bewerben) | 2026-12-20; [digest](digests/2026-12-20.md) | Distinct Bern-client campaign from RA-063 Lungern; new recruiter reference, different client locality and work scope; no reopening claimed |
 
@@ -607,13 +612,13 @@ This compact background table records only public campaign evidence. Historical 
 
 | RA-180 | 1 | BRAND advert 325; English advert 356 | unknown | 2026-09-26 | 2026-12-24; [employer marks advert offline](https://www.beis.com/nl/career/detail/325) | 2026-12-24; closed; [Dutch advert](https://www.beis.com/nl/career/detail/325) and [English equivalent](https://www.beis.com/nl/career/detail/356) marked offline | unknown | No reopening evidence |
 
-| RA-035 | 1 | Indeed jk 25a9063aa2529d3f | unknown | unknown | unknown | 2027-01-01; unverified; [historical advert](https://be.indeed.com/viewjob?jk=25a9063aa2529d3f) blocked; distinct January L2/L3 intake recorded separately | unknown | No reopening verified |
+| RA-035 | 1 | Indeed jk 25a9063aa2529d3f | unknown | unknown | unknown | 2027-01-02; unverified; [historical advert](https://be.indeed.com/viewjob?jk=25a9063aa2529d3f) blocked; distinct January L2/L3 intake recorded separately | unknown | No reopening verified |
 
-| RA-060 | 1 | Teamtailor job 6921840 | unknown | unknown | unknown | 2027-01-01; unverified; [exact advert](https://career.ropeaccess.se/jobs/6921840-blade-repair-technicians-2026) inaccessible | unknown | No reopening verified |
+| RA-060 | 1 | Teamtailor job 6921840 | unknown | unknown | unknown | 2027-01-02; unverified; [exact advert](https://career.ropeaccess.se/jobs/6921840-blade-repair-technicians-2026) inaccessible | unknown | No reopening verified |
 
-| RA-102 | 1 | dasteam DVJmzmJTURESWP737yyWPW; possible same-campaign advert x0iovp | unknown | unknown | unknown | 2027-01-01; unverified; [historical advert](https://team.jobs/stellen/gebaeudereiniger-in/cordiste-vitreux-%28h-f-d%29/DVJmzmJTURESWP737yyWPW) inaccessible; [current Lausanne listing](https://team.jobs/stellen/geruestmonteur-geruestbauer-polybauer/cordiste-vitreux-%28h-f-d%29/Db9C4voxxRNE4sv4nWxwxR) does not establish a distinct intake | unknown | No reopening verified |
+| RA-102 | 1 | dasteam DVJmzmJTURESWP737yyWPW; possible same-campaign advert x0iovp | unknown | unknown | unknown | 2027-01-02; unverified; [historical advert](https://team.jobs/stellen/gebaeudereiniger-in/cordiste-vitreux-%28h-f-d%29/DVJmzmJTURESWP737yyWPW) inaccessible; [current Lausanne listing](https://team.jobs/stellen/geruestmonteur-geruestbauer-polybauer/cordiste-vitreux-%28h-f-d%29/Db9C4voxxRNE4sv4nWxwxR) does not establish a distinct intake | unknown | No reopening verified |
 
-| RA-158 | 1 | Indeed jk 13d56a257f5d065b | unknown | unknown | unknown | 2027-01-01; unverified; [exact advert](https://lu.indeed.com/viewjob?jk=13d56a257f5d065b) inaccessible | unknown | No reopening verified |
+| RA-158 | 1 | Indeed jk 13d56a257f5d065b | unknown | unknown | unknown | 2027-01-02; unverified; [exact advert](https://lu.indeed.com/viewjob?jk=13d56a257f5d065b) inaccessible | unknown | No reopening verified |
 
 | RA-357 | 1 | Teamtailor 8695355; LinkedIn 4487843092; recruitment post 7525859371390746624 | 2026-12-24 | 2026-12-24 | unknown | 2026-12-24; open; [employer ATS advert](https://groupena.teamtailor.com/jobs/8695355-technicien-cordiste-h-f) and active job-specific email instructions in the recruitment post | 2026-12-24; [digest](digests/2026-12-24.md) | Separate January 2027 intake: two IRATA 2/3-only hires; distinct from immediate-start BTH welder/roofer recruitment accepting Level 1. No reopening claimed. |
 
@@ -626,15 +631,15 @@ This compact background table records only public campaign evidence. Historical 
 
 | RA-027 | 1 | Historical canonical advert | unknown | unknown | unknown | 2026-12-26; unverified; [exact advert](https://portal.oproma.de/jobs/industriekletterer-all-genders-rotorblattreparaturen-ID-5909183) did not expose a verifiable current listing | unknown | No reopening verified |
 
-| RA-055 | 1 | Historical canonical advert | unknown | unknown | unknown | 2027-01-01; unverified; [exact advert](https://jobs.swire-re.com/o/rope-access-ndt-technicians) did not expose a verifiable current listing | unknown | No reopening verified |
+| RA-055 | 1 | Historical canonical advert | unknown | unknown | unknown | 2027-01-02; unverified; [exact advert](https://jobs.swire-re.com/o/rope-access-ndt-technicians) did not expose a verifiable current listing | unknown | No reopening verified |
 
-| RA-062 | 1 | Historical canonical advert | unknown | unknown | unknown | 2027-01-01; unverified; [exact advert](https://www.team.jobs/en/job-offers/zimmermann/cordiste-irata-3-%28h-f-d%29/90473) did not expose a verifiable current listing | unknown | No reopening verified |
+| RA-062 | 1 | Historical canonical advert | unknown | unknown | unknown | 2027-01-02; unverified; [exact advert](https://www.team.jobs/en/job-offers/zimmermann/cordiste-irata-3-%28h-f-d%29/90473) did not expose a verifiable current listing | unknown | No reopening verified |
 
 | RA-146 | 1 | Historical canonical advert | unknown | unknown | unknown | 2026-12-26; unverified; [exact advert](https://uk.linkedin.com/jobs/view/multi-skilled-rope-access-technicians-at-can-group-4464340362) did not expose a verifiable current listing | unknown | No reopening verified |
 
 | RA-188 | 1 | DYWIDAG BambooHR 796; BA 10001-1003822870-S | unknown | unknown | unknown | 2026-12-29; [original employer application route](https://dywidag.bamboohr.com/careers/796) did not expose a working form; [BA advert](https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003822870-S) describes the same spring 2027 Munich project | unknown | No reopening verified |
 
-| RA-244 | 1 | Historical canonical advert | unknown | unknown | unknown | 2026-12-26; unverified; [exact advert](https://careers.uk.altradservices.com/vacancies/2176/rope-access-sprayers.html) did not expose a verifiable current listing | unknown | No reopening verified |
+| RA-244 | 1 | Historical canonical advert | unknown | unknown | unknown | 2027-01-02; unverified; [exact advert](https://careers.uk.altradservices.com/vacancies/2176/rope-access-sprayers.html) did not expose a verifiable current listing | unknown | No reopening verified |
 
 | RA-167 | 1 | Swire /l3-amour-edge-technician | unknown | unknown | 2026-12-26; listed project ended in September; [employer advert](https://jobs.swire-re.com/o/l3-amour-edge-technician) | 2026-12-26; campaign window ended; no evidence of a current intake for this project | unknown | No reopening evidence |
 
@@ -677,3 +682,8 @@ This compact background table records only public campaign evidence. Historical 
 | RA-238 | 1 | ANOFM 3363395 | unknown | unknown | 2027-01-01; ANOFM deadline of 2026-12-31 passed; [exact advert](https://mediere.anofm.ro/app/module/mediere/job/3363395) | 2027-01-01; expired; [exact advert](https://mediere.anofm.ro/app/module/mediere/job/3363395) | unknown | No reopening verified |
 | RA-264 | 1 | Pracuj 12262330 | unknown | unknown | 2027-01-01; Pracuj marks the exact installation advert expired; [exact advert](https://www.pracuj.pl/praca/technik-instalacji-turbin-wiatrowych-k-m-niemcy,oferta,12262330) | 2027-01-01; expired; [exact advert](https://www.pracuj.pl/praca/technik-instalacji-turbin-wiatrowych-k-m-niemcy,oferta,12262330) | unknown | No reopening verified |
 | RA-385 | 1 | Employer careers page /cariere/; Alpinist utilitar | 2027-01-01 | 2027-01-01 | unknown | 2027-01-01; open; [employer lists the role and provides role-specific application instructions](https://utilalpin.solutions/cariere/) | 2027-01-01; [digest](digests/2027-01-01.md) | Distinct Cluj-Napoca employer recruitment for rope-access works; no reopening claimed |
+| RA-386 | 1 | CVHOLD 1377d87a-3125-412f-9f0a-7ffed632f9fb | 2027-01-02 | 2027-01-02 | unknown | 2027-01-02; open; [recruiter-posted advert with vacancy-specific email instructions](https://cvhold.com/en/jobs/locations/de/unspecified/hiring-rope-access-technicians-for-wind-turbine-blade-repair-1377d87a-3125-412f-9f0a-7ffed632f9fb) | 2027-01-02; [digest](digests/2027-01-02.md) | March 2027 blade-repair intake in Germany; no reopening claimed |
+| RA-387 | 1 | Red Sky company recruitment post; Mullingar; 2027-01-11 | 2027-01-02 | 2027-01-02 | unknown | 2027-01-02; open; [recruiter-authored advert with vacancy-specific instructions](https://uk.linkedin.com/company/red-sky-resourcing#:~:text=We%27re%20recruiting%20rope%20access%20welders) | 2027-01-02; [digest](digests/2027-01-02.md) | Mullingar project is distinct from the Pembroke refinery shutdown; no reopening claimed |
+| RA-388 | 1 | Platsbanken 31803450; Jobbvakanser and Anyvance mirrors | 2027-01-02 | 2027-01-02 | unknown | 2027-01-02; open; [Platsbanken mirror with open deadline and employer application instructions](https://www.jobbvakanser.se/annons/31803450-vi-soker-en-erfaren-reptekniker-med-projektansvar-sprat-level-2-3/) | 2027-01-02; [digest](digests/2027-01-02.md) | Project-lead duties and 1,000-hour requirement distinguish it from the ordinary technician intake; no reopening claimed |
+| RA-389 | 1 | Employer vacancy /jobs/blade-repair-technicians/ | 2027-01-02 | 2027-01-02 | unknown | 2027-01-02; open; [employer advert with embedded vacancy-specific application form](https://geo-structural.co.uk/jobs/blade-repair-technicians/) | 2027-01-02; [digest](digests/2027-01-02.md) | Employer states it secured contracts for the 2027 blade season; no reopening claimed |
+| RA-390 | 1 | OEG contractor requisition 638 | 2027-01-02 | 2027-01-02 | unknown | 2027-01-02; open; [employer requisition and separate vacancy-specific application form](https://contractorjobs.oeg.group/job/blade-repair-level-3-rope-access-technician-uk-eu-apac-638.aspx); [application](https://contractorjobs.oeg.group/job/blade-repair-level-3-rope-access-technician-uk-eu-apac-638/apply.aspx) | 2027-01-02; [digest](digests/2027-01-02.md) | February 2027 blade-repair mobilisation, distinct from general rope-access supervision; no reopening claimed |
